@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 962" width="1200" height="962" role="img" aria-labelledby="t d">
+<title id="t">The stars say 4.6, the ledger says no.</title>
+<desc id="d">Four panels. 1: the user shows a menu with Test Barrel 2021, Malbec, 4.6 stars; Blue Door 2021, Tinto Fino, 3.9 stars; and Paper Boat, Riesling, 11.5 percent. The user asks: which tonight? 2: the model opens the user&#x27;s own notes: Malbec is disliked, Tempranillo is to try, Riesling is loved. The stars are left out. 3: Test Barrel drops out: Malbec is disliked, and the ledger rated this wine 2.5. Blue Door stays, because Tinto Fino is Tempranillo, and so does Paper Boat. 4: the answer. First Blue Door 2021, want to try, alcohol unknown. Second Paper Boat, loved, alcohol 11.5 percent. An information line says: the menu gives no year for Paper Boat, so the 2022 row was used.</desc>
+<style>
+.s { font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.h { font-family: Georgia, 'Times New Roman', serif; }
+.m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; }
+.b { font-weight: 700; }
+</style>
+<defs><pattern id="tarali-3" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#ECEEF1"/><rect width="4" height="12" fill="#CDD2DA"/></pattern></defs>
+<rect width="1200" height="962" rx="18" fill="#F8F5F0"/>
+<text x="56" y="88" class="h b" font-size="39" fill="#2A2023" data-w="1088">The stars say 4.6, the ledger says no.</text>
+<text x="56" y="130" class="s" font-size="23" fill="#62585A" data-w="1088">One invented menu, from photo or text to answer.</text>
+<rect x="56" y="164" width="532" height="346" rx="14" fill="#FFFFFF" stroke="#D9D1C5" stroke-width="3"/>
+<circle cx="90" cy="198" r="19" fill="#2A2023" stroke="none" stroke-width="0"/>
+<text x="90" y="205" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">1</text>
+<text x="120" y="206" class="s b" font-size="22" fill="#2A2023" data-w="450">The user shows a menu</text>
+<rect x="612" y="164" width="532" height="346" rx="14" fill="#FFFFFF" stroke="#D9D1C5" stroke-width="3"/>
+<circle cx="646" cy="198" r="19" fill="#2A2023" stroke="none" stroke-width="0"/>
+<text x="646" y="205" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">2</text>
+<text x="676" y="206" class="s b" font-size="22" fill="#2A2023" data-w="450">The model opens the notes</text>
+<rect x="56" y="532" width="532" height="346" rx="14" fill="#FFFFFF" stroke="#D9D1C5" stroke-width="3"/>
+<circle cx="90" cy="566" r="19" fill="#2A2023" stroke="none" stroke-width="0"/>
+<text x="90" y="573" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">3</text>
+<text x="120" y="574" class="s b" font-size="22" fill="#2A2023" data-w="450">One bottle drops, two stay</text>
+<rect x="612" y="532" width="532" height="346" rx="14" fill="#FFFFFF" stroke="#D9D1C5" stroke-width="3"/>
+<circle cx="646" cy="566" r="19" fill="#2A2023" stroke="none" stroke-width="0"/>
+<text x="646" y="573" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">4</text>
+<text x="676" y="574" class="s b" font-size="22" fill="#2A2023" data-w="450">The answer says what it assumed</text>
+<path d="M117 436L114 493" stroke="#2A2023" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M143 436L146 493" stroke="#2A2023" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M100 442V380a30 28 0 0 1 60 0V442z" fill="#8E2445"/>
+<path d="M154 380L194 360" stroke="#8E2445" stroke-width="13" stroke-linecap="round" fill="none"/>
+<path d="M106 380L89 424" stroke="#8E2445" stroke-width="13" stroke-linecap="round" fill="none"/>
+<circle cx="130" cy="324" r="27" fill="#FAE8ED" stroke="#8E2445" stroke-width="4"/>
+<path d="M103 318a27 27 0 0 1 54 0q-20 -14 -54 0z" fill="#8E2445"/>
+<circle cx="122" cy="328" r="3" fill="#2A2023" stroke="none" stroke-width="0"/>
+<circle cx="140" cy="328" r="3" fill="#2A2023" stroke="none" stroke-width="0"/>
+<path d="M84 228H242a12 12 0 0 1 12 12V270a12 12 0 0 1 -12 12H148L134 292L120 282H84a12 12 0 0 1 -12 -12V240a12 12 0 0 1 12 -12z" fill="#FAE8ED" stroke="#8E2445" stroke-width="3" stroke-linejoin="round"/>
+<text x="92" y="264" class="h" font-size="20" fill="#2A2023" data-w="142">Which tonight?</text>
+<rect x="262" y="232" width="306" height="258" rx="6" fill="#F8F5F0" stroke="#9A8F86" stroke-width="3"/>
+<text x="415" y="264" class="h b" font-size="20" fill="#2A2023" text-anchor="middle" data-w="200">MENU</text>
+<text x="276" y="304" class="s b" font-size="18" fill="#2A2023" data-w="180">Test Barrel 2021</text>
+<text x="276" y="329" class="s" font-size="18" fill="#62585A" data-w="180">Malbec</text>
+<rect x="460" y="290" width="94" height="40" rx="8" fill="url(#tarali-3)" stroke="#5C636F" stroke-width="2"/>
+<rect x="473" y="297" width="68" height="26" rx="6" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="507" y="317" class="s" font-size="18" fill="#5C636F" text-anchor="middle" data-w="74">★ 4.6</text>
+<text x="276" y="370" class="s b" font-size="18" fill="#2A2023" data-w="180">Blue Door 2021</text>
+<text x="276" y="395" class="s" font-size="18" fill="#62585A" data-w="180">Tinto Fino</text>
+<rect x="460" y="356" width="94" height="40" rx="8" fill="url(#tarali-3)" stroke="#5C636F" stroke-width="2"/>
+<rect x="473" y="363" width="68" height="26" rx="6" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="507" y="383" class="s" font-size="18" fill="#5C636F" text-anchor="middle" data-w="74">★ 3.9</text>
+<text x="276" y="436" class="s b" font-size="18" fill="#2A2023" data-w="180">Paper Boat</text>
+<text x="276" y="461" class="s" font-size="18" fill="#62585A" data-w="180">Riesling · 11.5%</text>
+<path d="M672 446L672 492" stroke="#62585A" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M700 446L700 492" stroke="#62585A" stroke-width="12" stroke-linecap="round" fill="none"/>
+<rect x="654" y="368" width="64" height="82" rx="12" fill="#1B5F6D" stroke="none" stroke-width="0"/>
+<rect x="669" y="386" width="34" height="22" rx="5" fill="#E1F0F2" stroke="none" stroke-width="0"/>
+<path d="M716 382L764 346" stroke="#1B5F6D" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M656 382L639 426" stroke="#1B5F6D" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M686 302L686 288" stroke="#1B5F6D" stroke-width="5" stroke-linecap="round" fill="none"/>
+<circle cx="686" cy="284" r="7" fill="#1B5F6D" stroke="none" stroke-width="0"/>
+<rect x="650" y="302" width="72" height="56" rx="14" fill="#E1F0F2" stroke="#1B5F6D" stroke-width="4"/>
+<circle cx="672" cy="328" r="7" fill="#1B5F6D" stroke="none" stroke-width="0"/>
+<circle cx="700" cy="328" r="7" fill="#1B5F6D" stroke="none" stroke-width="0"/>
+<rect x="762" y="232" width="362" height="170" rx="6" fill="#FFFFFF" stroke="#8E2445" stroke-width="3"/>
+<text x="780" y="264" class="h b" font-size="20" fill="#8E2445" data-w="320">The user&#x27;s own notes</text>
+<text x="780" y="302" class="h" font-size="20" fill="#2A2023" data-w="160">Malbec</text>
+<text x="1106" y="302" class="h b" font-size="20" fill="#8E2445" text-anchor="end" data-w="160">disliked</text>
+<text x="780" y="338" class="h" font-size="20" fill="#2A2023" data-w="160">Tempranillo</text>
+<text x="1106" y="338" class="h b" font-size="20" fill="#8E2445" text-anchor="end" data-w="160">want to try</text>
+<text x="780" y="374" class="h" font-size="20" fill="#2A2023" data-w="160">Riesling</text>
+<text x="1106" y="374" class="h b" font-size="20" fill="#8E2445" text-anchor="end" data-w="160">loved</text>
+<rect x="772" y="432" width="94" height="40" rx="8" fill="url(#tarali-3)" stroke="#5C636F" stroke-width="2"/>
+<path d="M768 476L870 428" stroke="#5C636F" stroke-width="4" stroke-linecap="round" fill="none"/>
+<rect x="785" y="439" width="68" height="26" rx="6" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="819" y="459" class="s" font-size="18" fill="#5C636F" text-anchor="middle" data-w="74">★ 4.6</text>
+<rect x="880" y="432" width="94" height="40" rx="8" fill="url(#tarali-3)" stroke="#5C636F" stroke-width="2"/>
+<path d="M876 476L978 428" stroke="#5C636F" stroke-width="4" stroke-linecap="round" fill="none"/>
+<rect x="893" y="439" width="68" height="26" rx="6" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="927" y="459" class="s" font-size="18" fill="#5C636F" text-anchor="middle" data-w="74">★ 3.9</text>
+<text x="992" y="458" class="s" font-size="19" fill="#62585A" data-w="130">left out</text>
+<rect x="76" y="604" width="492" height="74" rx="8" fill="#F8F5F0" stroke="#9A8F86" stroke-width="3" stroke-dasharray="8 7"/>
+<text x="96" y="635" class="s b" font-size="20" fill="#2A2023" data-w="300">Test Barrel 2021</text>
+<text x="96" y="662" class="h" font-size="19" fill="#8E2445" data-w="300">Disliked grape, and rated 2.5 before</text>
+<text x="550" y="649" class="m b" font-size="20" fill="#62585A" text-anchor="end" data-w="140">drops out</text>
+<rect x="76" y="692" width="492" height="74" rx="8" fill="#E1F0F2" stroke="#1B5F6D" stroke-width="3"/>
+<text x="96" y="723" class="s b" font-size="20" fill="#2A2023" data-w="300">Blue Door 2021</text>
+<text x="96" y="750" class="h" font-size="19" fill="#8E2445" data-w="300">Tinto Fino = Tempranillo: to try</text>
+<text x="550" y="737" class="m b" font-size="20" fill="#1B5F6D" text-anchor="end" data-w="140">stays</text>
+<rect x="76" y="780" width="492" height="74" rx="8" fill="#E1F0F2" stroke="#1B5F6D" stroke-width="3"/>
+<text x="96" y="811" class="s b" font-size="20" fill="#2A2023" data-w="300">Paper Boat</text>
+<text x="96" y="838" class="h" font-size="19" fill="#8E2445" data-w="300">Riesling is loved</text>
+<text x="550" y="825" class="m b" font-size="20" fill="#1B5F6D" text-anchor="end" data-w="140">stays</text>
+<rect x="632" y="600" width="492" height="258" rx="8" fill="#E1F0F2" stroke="#1B5F6D" stroke-width="3"/>
+<text x="652" y="634" class="m b" font-size="20" fill="#2A2023" data-w="250">#1 Blue Door 2021</text>
+<text x="1106" y="634" class="h" font-size="19" fill="#8E2445" text-anchor="end" data-w="180">want to try</text>
+<text x="652" y="662" class="m b" font-size="19" fill="#1B5F6D" data-w="300">Alcohol: unknown</text>
+<text x="652" y="708" class="m b" font-size="20" fill="#2A2023" data-w="250">#2 Paper Boat</text>
+<text x="1106" y="708" class="h" font-size="19" fill="#8E2445" text-anchor="end" data-w="180">loved</text>
+<text x="652" y="736" class="m" font-size="19" fill="#2A2023" data-w="300">Alcohol: 11.5%</text>
+<rect x="646" y="760" width="464" height="82" rx="8" fill="#FFFFFF" stroke="#1B5F6D" stroke-width="2"/>
+<circle cx="674" cy="801" r="15" fill="#1B5F6D" stroke="none" stroke-width="0"/>
+<text x="674" y="808" class="h b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="20">i</text>
+<text x="702" y="794" class="s" font-size="19" fill="#2A2023" data-w="400">No year on the menu for Paper Boat:</text>
+<text x="702" y="819" class="s" font-size="19" fill="#2A2023" data-w="400">the 2022 row was used.</text>
+<rect x="56" y="910" width="1088" height="2" rx="0" fill="#D9D1C5" stroke="none" stroke-width="0"/>
+<text x="600" y="942" class="s" font-size="17" fill="#62585A" text-anchor="middle" data-w="1088">© 2027 Serhat Kucukler (serhatkucukler) · CC BY 4.0 · github.com/serhatkucukler/wine-assistant</text>
+</svg>

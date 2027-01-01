@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1282" width="1200" height="1282" role="img" aria-labelledby="t d">
+<title id="t">The user writes the lists, the script the ratings.</title>
+<desc id="d">The file taste-profile.md shown as a page, shortened, with six notes beside it. All values are invented samples. Red grapes: loved Cabernet Franc, Merlot; want to try Tempranillo; neutral Gamay; disliked Malbec. White grapes: loved Albariño, Riesling; want to try Verdejo; neutral Pinot Blanc; disliked Chardonnay. Preferred regions: red Douro, Colchagua; white Mosel, Vinho Verde. Blends: a blend counts as its largest grape, which is written first. Tasting ledger, six of eight red rows: Square Table 2020 4.2 Loved; Harbour Red 2020 4.0 Loved; Rainy Tuesday 2021 3.7 Loved; Rainy Tuesday 2021 3.2 Liked; Odd Sock 2022 3.1 Liked, corrected; Test Barrel 2021 2.5 Disliked. Notes. 1, by the user, by hand: the lists decide first; want to try goes to the top, then grapes on no list, then loved; neutral and disliked drop out; a rosé uses the red lists. 2, by the user, by hand: regions only break a tie, no wine is dropped for them. 3, by the user, by hand: if the largest grape is disliked, the whole blend is dropped. 4, by the script: the ledger says how much a wine was liked, and the reasons in the next answer are tied to these ratings. 5, by the script: tasted twice means two rows, the first one stays. 6, by the script: after a rating of 3.0 or lower, this producer&#x27;s wines move down on a tie.</desc>
+<style>
+.s { font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.h { font-family: Georgia, 'Times New Roman', serif; }
+.m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; }
+.b { font-weight: 700; }
+</style>
+<defs></defs>
+<rect width="1200" height="1282" rx="18" fill="#F8F5F0"/>
+<text x="56" y="88" class="h b" font-size="39" fill="#2A2023" data-w="1088">The user writes the lists, the script the ratings.</text>
+<text x="56" y="130" class="s" font-size="23" fill="#62585A" data-w="1088">taste-profile.md with its invented samples, shortened, and what each part does next.</text>
+<rect x="64" y="172" width="650" height="1040" rx="6" fill="#DAADBB" stroke="none" stroke-width="0"/>
+<rect x="56" y="164" width="650" height="1040" rx="6" fill="#FFFDF9" stroke="#8E2445" stroke-width="3"/>
+<text x="82" y="206" class="m b" font-size="24" fill="#8E2445" data-w="400"># Taste profile</text>
+<text x="82" y="236" class="m" font-size="18" fill="#62585A" data-w="590">&gt; All of this is an invented sample value</text>
+<text x="82" y="284" class="m b" font-size="20" fill="#8E2445" data-w="400">## Red grapes</text>
+<text x="82" y="456" class="m b" font-size="20" fill="#8E2445" data-w="400">## White grapes</text>
+<text x="82" y="316" class="h b" font-size="19" fill="#2A2023" data-w="160">Loved:</text>
+<text x="220" y="316" class="h" font-size="19" fill="#2A2023" data-w="240">Cabernet Franc, Merlot</text>
+<text x="82" y="346" class="h b" font-size="19" fill="#2A2023" data-w="160">Want to try:</text>
+<text x="220" y="346" class="h" font-size="19" fill="#2A2023" data-w="240">Tempranillo</text>
+<text x="82" y="376" class="h b" font-size="19" fill="#2A2023" data-w="160">Neutral:</text>
+<text x="220" y="376" class="h" font-size="19" fill="#2A2023" data-w="240">Gamay</text>
+<text x="82" y="406" class="h b" font-size="19" fill="#2A2023" data-w="160">Disliked:</text>
+<text x="220" y="406" class="h" font-size="19" fill="#2A2023" data-w="240">Malbec</text>
+<text x="82" y="488" class="h b" font-size="19" fill="#2A2023" data-w="160">Loved:</text>
+<text x="220" y="488" class="h" font-size="19" fill="#2A2023" data-w="240">Albariño, Riesling</text>
+<text x="82" y="518" class="h b" font-size="19" fill="#2A2023" data-w="160">Want to try:</text>
+<text x="220" y="518" class="h" font-size="19" fill="#2A2023" data-w="240">Verdejo</text>
+<text x="82" y="548" class="h b" font-size="19" fill="#2A2023" data-w="160">Neutral:</text>
+<text x="220" y="548" class="h" font-size="19" fill="#2A2023" data-w="240">Pinot Blanc</text>
+<text x="82" y="578" class="h b" font-size="19" fill="#2A2023" data-w="160">Disliked:</text>
+<text x="220" y="578" class="h" font-size="19" fill="#2A2023" data-w="240">Chardonnay</text>
+<text x="82" y="628" class="m b" font-size="20" fill="#8E2445" data-w="400">## Preferred regions</text>
+<text x="82" y="660" class="h b" font-size="19" fill="#2A2023" data-w="160">Red:</text>
+<text x="220" y="660" class="h" font-size="19" fill="#2A2023" data-w="240">Douro, Colchagua</text>
+<text x="82" y="690" class="h b" font-size="19" fill="#2A2023" data-w="160">White:</text>
+<text x="220" y="690" class="h" font-size="19" fill="#2A2023" data-w="240">Mosel, Vinho Verde</text>
+<text x="82" y="740" class="m b" font-size="20" fill="#8E2445" data-w="400">## Blends</text>
+<text x="82" y="772" class="h" font-size="19" fill="#2A2023" data-w="560">A blend counts as its largest grape, which is</text>
+<text x="82" y="797" class="h" font-size="19" fill="#2A2023" data-w="560">written first: Merlot, Cabernet Franc (blend)</text>
+<text x="82" y="848" class="m b" font-size="20" fill="#8E2445" data-w="400">## Tasting ledger</text>
+<text x="318" y="848" class="m" font-size="18" fill="#8E2445" data-w="120">### Red</text>
+<rect x="76" y="864" width="610" height="34" rx="4" fill="#F9F0D9" stroke="none" stroke-width="0"/>
+<text x="90" y="887" class="s b" font-size="18" fill="#2A2023" data-w="110">Wine</text>
+<text x="296" y="887" class="s b" font-size="18" fill="#2A2023" data-w="110">Rating</text>
+<text x="366" y="887" class="s b" font-size="18" fill="#2A2023" data-w="110">Label</text>
+<text x="468" y="887" class="s b" font-size="18" fill="#2A2023" data-w="110">Date</text>
+<text x="594" y="887" class="s b" font-size="18" fill="#2A2023" data-w="110">Source</text>
+<text x="90" y="926" class="h" font-size="18" fill="#2A2023" data-w="200">Square Table 2020</text>
+<text x="296" y="926" class="h b" font-size="18" fill="#2A2023" data-w="60">4.2</text>
+<text x="366" y="926" class="h" font-size="18" fill="#2A2023" data-w="98">Loved</text>
+<text x="468" y="926" class="h" font-size="18" fill="#2A2023" data-w="120">2024-05-18</text>
+<text x="594" y="926" class="h" font-size="18" fill="#2A2023" data-w="100">manual</text>
+<path d="M78 940L682 940" stroke="#D9D1C5" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<text x="90" y="966" class="h" font-size="18" fill="#2A2023" data-w="200">Harbour Red 2020</text>
+<text x="296" y="966" class="h b" font-size="18" fill="#2A2023" data-w="60">4.0</text>
+<text x="366" y="966" class="h" font-size="18" fill="#2A2023" data-w="98">Loved</text>
+<text x="468" y="966" class="h" font-size="18" fill="#2A2023" data-w="120">2024-03-02</text>
+<text x="594" y="966" class="h" font-size="18" fill="#2A2023" data-w="100">manual</text>
+<path d="M78 980L682 980" stroke="#D9D1C5" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<text x="90" y="1006" class="h" font-size="18" fill="#2A2023" data-w="200">Rainy Tuesday 2021</text>
+<text x="296" y="1006" class="h b" font-size="18" fill="#2A2023" data-w="60">3.7</text>
+<text x="366" y="1006" class="h" font-size="18" fill="#2A2023" data-w="98">Loved</text>
+<text x="468" y="1006" class="h" font-size="18" fill="#2A2023" data-w="120">2024-06-15</text>
+<text x="594" y="1006" class="h" font-size="18" fill="#2A2023" data-w="100">manual</text>
+<path d="M78 1020L682 1020" stroke="#D9D1C5" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<text x="90" y="1046" class="h" font-size="18" fill="#2A2023" data-w="200">Rainy Tuesday 2021</text>
+<text x="296" y="1046" class="h b" font-size="18" fill="#2A2023" data-w="60">3.2</text>
+<text x="366" y="1046" class="h" font-size="18" fill="#2A2023" data-w="98">Liked</text>
+<text x="468" y="1046" class="h" font-size="18" fill="#2A2023" data-w="120">2024-01-20</text>
+<text x="594" y="1046" class="h" font-size="18" fill="#2A2023" data-w="100">manual</text>
+<path d="M78 1060L682 1060" stroke="#D9D1C5" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<text x="90" y="1086" class="h" font-size="18" fill="#2A2023" data-w="200">Odd Sock 2022</text>
+<text x="296" y="1086" class="h b" font-size="18" fill="#2A2023" data-w="60">3.1</text>
+<text x="366" y="1086" class="h" font-size="18" fill="#2A2023" data-w="98">Liked</text>
+<text x="468" y="1086" class="h" font-size="18" fill="#2A2023" data-w="120">2024-02-24</text>
+<text x="594" y="1086" class="h" font-size="18" fill="#2A2023" data-w="100">corrected</text>
+<path d="M78 1100L682 1100" stroke="#D9D1C5" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<text x="90" y="1126" class="h" font-size="18" fill="#2A2023" data-w="200">Test Barrel 2021</text>
+<text x="296" y="1126" class="h b" font-size="18" fill="#2A2023" data-w="60">2.5</text>
+<text x="366" y="1126" class="h" font-size="18" fill="#2A2023" data-w="98">Disliked</text>
+<text x="468" y="1126" class="h" font-size="18" fill="#2A2023" data-w="120">2024-05-04</text>
+<text x="594" y="1126" class="h" font-size="18" fill="#2A2023" data-w="100">manual</text>
+<text x="82" y="1166" class="s" font-size="18" fill="#62585A" data-w="600">6 of 8 red rows, Source shortened. Left out: Grape, Producer,</text>
+<text x="82" y="1190" class="s" font-size="18" fill="#62585A" data-w="600">Note, the lines with &gt; and the tables White and Rose.</text>
+<text x="772" y="200" class="h b" font-size="23" fill="#2A2023" data-w="372">What it does next,</text>
+<text x="772" y="230" class="h b" font-size="23" fill="#2A2023" data-w="372">and who fills it in</text>
+<path d="M692 296H700V604H692" fill="none" stroke="#8E2445" stroke-width="3" stroke-linejoin="round"/>
+<path d="M700 450.0H722L750 344.0H772" fill="none" stroke="#8E2445" stroke-width="3" stroke-linejoin="round"/>
+<rect x="772" y="258" width="372" height="172" rx="10" fill="#FAE8ED" stroke="#8E2445" stroke-width="3"/>
+<circle cx="800" cy="286" r="19" fill="#2A2023" stroke="none" stroke-width="0"/>
+<text x="800" y="293" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">1</text>
+<text x="828" y="293" class="h b" font-size="20" fill="#2A2023" data-w="306">The lists decide first</text>
+<text x="792" y="326" class="s" font-size="18" fill="#2A2023" data-w="340">Want to try goes to the top, then</text>
+<text x="792" y="350" class="s" font-size="18" fill="#2A2023" data-w="340">grapes on no list, then loved.</text>
+<text x="792" y="374" class="s" font-size="18" fill="#2A2023" data-w="340">Neutral and disliked drop out.</text>
+<text x="792" y="398" class="s" font-size="18" fill="#2A2023" data-w="340">A rosé uses the red lists.</text>
+<rect x="926" y="413" width="206" height="32" rx="16" fill="#8E2445" stroke="none" stroke-width="0"/>
+<text x="1029" y="435" class="h" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="192">by the user, by hand</text>
+<path d="M692 640H700V700H692" fill="none" stroke="#8E2445" stroke-width="3" stroke-linejoin="round"/>
+<path d="M700 670.0H722L750 520.0H772" fill="none" stroke="#8E2445" stroke-width="3" stroke-linejoin="round"/>
+<rect x="772" y="458" width="372" height="124" rx="10" fill="#FAE8ED" stroke="#8E2445" stroke-width="3"/>
+<circle cx="800" cy="486" r="19" fill="#2A2023" stroke="none" stroke-width="0"/>
+<text x="800" y="493" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">2</text>
+<text x="828" y="493" class="h b" font-size="20" fill="#2A2023" data-w="306">Regions only break a tie</text>
+<text x="792" y="526" class="s" font-size="18" fill="#2A2023" data-w="340">Of two equal wines, the one from</text>
+<text x="792" y="550" class="s" font-size="18" fill="#2A2023" data-w="340">here moves up. None is dropped.</text>
+<rect x="926" y="565" width="206" height="32" rx="16" fill="#8E2445" stroke="none" stroke-width="0"/>
+<text x="1029" y="587" class="h" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="192">by the user, by hand</text>
+<path d="M692 752H700V806H692" fill="none" stroke="#8E2445" stroke-width="3" stroke-linejoin="round"/>
+<path d="M700 779.0H722L750 668.0H772" fill="none" stroke="#8E2445" stroke-width="3" stroke-linejoin="round"/>
+<rect x="772" y="606" width="372" height="124" rx="10" fill="#FAE8ED" stroke="#8E2445" stroke-width="3"/>
+<circle cx="800" cy="634" r="19" fill="#2A2023" stroke="none" stroke-width="0"/>
+<text x="800" y="641" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">3</text>
+<text x="828" y="641" class="h b" font-size="20" fill="#2A2023" data-w="306">Blends get a rule</text>
+<text x="792" y="674" class="s" font-size="18" fill="#2A2023" data-w="340">Largest grape disliked: the</text>
+<text x="792" y="698" class="s" font-size="18" fill="#2A2023" data-w="340">whole blend is dropped.</text>
+<rect x="926" y="713" width="206" height="32" rx="16" fill="#8E2445" stroke="none" stroke-width="0"/>
+<text x="1029" y="735" class="h" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="192">by the user, by hand</text>
+<path d="M692 866H700V956H692" fill="none" stroke="#76570C" stroke-width="3" stroke-linejoin="round"/>
+<path d="M700 911.0H722L750 816.0H772" fill="none" stroke="#76570C" stroke-width="3" stroke-linejoin="round"/>
+<rect x="772" y="754" width="372" height="124" rx="10" fill="#F9F0D9" stroke="#76570C" stroke-width="3"/>
+<circle cx="800" cy="782" r="19" fill="#2A2023" stroke="none" stroke-width="0"/>
+<text x="800" y="789" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">4</text>
+<text x="828" y="789" class="h b" font-size="20" fill="#2A2023" data-w="306">The ledger says how much</text>
+<text x="792" y="822" class="s" font-size="18" fill="#2A2023" data-w="340">Reasons in the next answer are</text>
+<text x="792" y="846" class="s" font-size="18" fill="#2A2023" data-w="340">tied to these ratings.</text>
+<rect x="996" y="861" width="136" height="32" rx="16" fill="#76570C" stroke="none" stroke-width="0"/>
+<text x="1064" y="883" class="s" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="122">by the script</text>
+<path d="M692 968H700V1036H692" fill="none" stroke="#76570C" stroke-width="3" stroke-linejoin="round"/>
+<path d="M700 1002.0H722L750 964.0H772" fill="none" stroke="#76570C" stroke-width="3" stroke-linejoin="round"/>
+<rect x="772" y="902" width="372" height="124" rx="10" fill="#F9F0D9" stroke="#76570C" stroke-width="3"/>
+<circle cx="800" cy="930" r="19" fill="#2A2023" stroke="none" stroke-width="0"/>
+<text x="800" y="937" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">5</text>
+<text x="828" y="937" class="h b" font-size="20" fill="#2A2023" data-w="306">Tasted twice, two rows</text>
+<text x="792" y="970" class="s" font-size="18" fill="#2A2023" data-w="340">The second tasting is added,</text>
+<text x="792" y="994" class="s" font-size="18" fill="#2A2023" data-w="340">the first one stays.</text>
+<rect x="996" y="1009" width="136" height="32" rx="16" fill="#76570C" stroke="none" stroke-width="0"/>
+<text x="1064" y="1031" class="s" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="122">by the script</text>
+<path d="M692 1102H700V1136H692" fill="none" stroke="#76570C" stroke-width="3" stroke-linejoin="round"/>
+<path d="M700 1119.0H722L750 1112.0H772" fill="none" stroke="#76570C" stroke-width="3" stroke-linejoin="round"/>
+<rect x="772" y="1050" width="372" height="124" rx="10" fill="#F9F0D9" stroke="#76570C" stroke-width="3"/>
+<circle cx="800" cy="1078" r="19" fill="#2A2023" stroke="none" stroke-width="0"/>
+<text x="800" y="1085" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">6</text>
+<text x="828" y="1085" class="h b" font-size="20" fill="#2A2023" data-w="306">A low rating lingers</text>
+<text x="792" y="1118" class="s" font-size="18" fill="#2A2023" data-w="340">3.0 or lower: on a tie, this</text>
+<text x="792" y="1142" class="s" font-size="18" fill="#2A2023" data-w="340">producer&#x27;s wines move down.</text>
+<rect x="996" y="1157" width="136" height="32" rx="16" fill="#76570C" stroke="none" stroke-width="0"/>
+<text x="1064" y="1179" class="s" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="122">by the script</text>
+<rect x="56" y="1230" width="1088" height="2" rx="0" fill="#D9D1C5" stroke="none" stroke-width="0"/>
+<text x="600" y="1262" class="s" font-size="17" fill="#62585A" text-anchor="middle" data-w="1088">© 2027 Serhat Kucukler (serhatkucukler) · CC BY 4.0 · github.com/serhatkucukler/wine-assistant</text>
+</svg>

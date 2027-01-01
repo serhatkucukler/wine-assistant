@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+.env
+*.log
+*.bak*
+.claude/settings.local.json
+# Personal wine notes never belong in this repository
+wine-notes/
+suggestions.jsonl

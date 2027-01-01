@@ -1,0 +1,503 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 3360" width="1200" height="3360" role="img" aria-labelledby="t d">
+<title id="t">Five ways in, and the two long ones step by step.</title>
+<desc id="d">A flow chart of the whole skill. Colours with labels: the model, the script, the user, left out or skipped; six-sided boxes are decisions. Start: /wine-assistant. Which route? The first one that fits wins. Route 1, first word setup: init makes two files with samples, taste-profile.md and home-cellar.md, and says how to remove the samples; a file already there is kept. End. Route 2, first word rate or a reported rating: goes on below. Route 3, only a number from 0 to 5 right after a suggestion, for example /wine-assistant 4 good match: score and comment are saved with the last suggestion in suggestions.jsonl, confirmed in one line. End. Route 4, in the glass, for a glass, one wine or a taste without a menu: two or three points on where it is felt, its cause and what it is typical for, perhaps one thing to do now, then the rate line; nothing is written. End. Route 5, anything else, a menu as photo, link or text: goes on below.
+Rating a wine: take the line apart; the note follows the dash, the rightmost valid number is the rating, the place goes into the note. Not understandable: ask the user. Find the wine in home-cellar.md, then taste-profile.md, then the web; not found is unknown, a guess from a photo is noted. Could it be two ledger wines: ask which one. Which command: not in the ledger, add; tasted again, retaste; old rating wrong, correct; only a note, or tasted again on the same day, note; old note wrong, correct --note; new rating and one more note, correct and then note; wrong grape, colour or date, by hand, end. The script runs with --dry-run first, then for real, writes taste-profile.md and backups, and runs check. Exit code not 0: 2 bad value, fix it; 3 other spelling, retaste with the ledger&#x27;s name; 3 similar but not sure, --allow-similar; 3 none but similar, its name or add; 3 several match, name maker or date; 5 not in the ledger, similar name or add; all of these repeat the command. 4 file refused, tell the user; 6 file shape wrong, stop and tell the user. Exit code 0: is it a new tasting, and did the user say the bottle came from home? No: the bottle count stays, and an info line says so if the wine is listed there. Yes: one fewer on the card, in Quick reference and Summary of home-cellar.md; with the last one card and line go and the rest is renumbered; new row in Opened bottles. New tasting, and technique known? No: skipped; after a correction only the Style signals line is written again. Yes: new row in Technique log, from home or not; with three or more rows its Style signals line is written again. Is check clean? No: say what was written and what was not. Yes: confirm in one line; if the note names a sensation, one line explains it. Should a grape change its list? Yes: propose it only. End.
+From a menu to three wines: show taste and suggest-recent read taste-profile.md and suggestions.jsonl. Kind of menu? Photo: unclear names are marked. Text: used as it is. Link: if the page lists no wines, one search for the same place, with the source named; if that gives nothing, ask the user for a photo or the text. Is the grape given? No: search for it. Still unknown: left out. Match names, for example Tinto Fino counts as Tempranillo; rosé uses the red lists, a blend the user&#x27;s blend rule. Disliked or neutral: dropped. Is any wine left? No: at most one with unknown grape, marked, or, if all were dropped, web picks with a plain warning; both skip the ranking. Yes: rank, want to try, then on no list, then loved. Safe wine wanted or a weak one forced in: no variety rule. Otherwise at most one loved grape and at least two different grapes. Tie-breakers between equal wines: preferred region up; producer rated 3.0 or lower down; suggested before and not in the ledger down; an earlier complaint counts and is named; an award is named with its year or year unknown. Web fact from the same maker and wine? No: thrown away. Yes: used, another year is named. Alcohol found? No: unknown, not guessed, no place in the order. Yes: from the menu, the producer&#x27;s or a shop&#x27;s page; only in a search result is marked with a question mark; if sources differ, the producer&#x27;s number, else a range. Then suggest-save writes suggestions.jsonl, and the whole answer comes as the last message, under 1500 characters. Later the user may score the advice with route 3 or rate the wine with route 2.
+Below: without a notes folder init runs and the work goes on with the samples, and an info line says so; only the three Ask boxes ask, any other gap gets the most sensible path and an info line, at most two; before each write to the ledger wrong input is refused, the old file is copied to backups, the new one is put in place in one step, then check runs.</desc>
+<style>
+.s { font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.h { font-family: Georgia, 'Times New Roman', serif; }
+.m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; }
+.b { font-weight: 700; }
+</style>
+<defs><marker id="ok-2A2023" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2A2023"/></marker><marker id="ok-62585A" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#62585A"/></marker><marker id="ok-76570C" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#76570C"/></marker></defs>
+<rect width="1200" height="3360" rx="18" fill="#F8F5F0"/>
+<text x="56" y="88" class="h b" font-size="39" fill="#2A2023" data-w="1088">Five ways in, and the two long ones step by step.</text>
+<text x="56" y="130" class="s" font-size="23" fill="#62585A" data-w="1088">The whole skill and the files it reads and writes. Wine names are invented.</text>
+<rect x="56" y="154" width="30" height="22" rx="5" fill="#E1F0F2" stroke="#1B5F6D" stroke-width="3"/>
+<text x="96" y="172" class="s" font-size="18" fill="#2A2023" data-w="124">the model</text>
+<rect x="226" y="154" width="30" height="22" rx="5" fill="#F9F0D9" stroke="#76570C" stroke-width="3"/>
+<text x="266" y="172" class="s" font-size="18" fill="#2A2023" data-w="122">the script</text>
+<rect x="394" y="154" width="30" height="22" rx="5" fill="#FAE8ED" stroke="#8E2445" stroke-width="3"/>
+<text x="434" y="172" class="s" font-size="18" fill="#2A2023" data-w="112">the user</text>
+<rect x="552" y="154" width="30" height="22" rx="5" fill="#ECEEF1" stroke="#5C636F" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="592" y="172" class="s" font-size="18" fill="#2A2023" data-w="200">left out or skipped</text>
+<path d="M776 154H806L814 165L806 176H776L768 165z" fill="#FFFFFF" stroke="#2A2023" stroke-width="3"/>
+<text x="824" y="172" class="s" font-size="18" fill="#2A2023" data-w="110">a decision</text>
+<rect x="56" y="200" width="330" height="56" rx="12" fill="#FAE8ED" stroke="#8E2445" stroke-width="3"/>
+<text x="221" y="235" class="m" font-size="20" fill="#8E2445" text-anchor="middle" data-w="290">/wine-assistant ...</text>
+<path d="M388 228H433" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<path d="M458 196H978L998 228L978 260H458L438 228z" fill="#FFFFFF" stroke="#2A2023" stroke-width="3" stroke-linejoin="round"/>
+<text x="718" y="234" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="528">Which route? The first one that fits wins.</text>
+<path d="M718 260V284M146 300V284H1054V300" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round"/>
+<path d="M146 284V303" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<rect x="40" y="306" width="212" height="384" rx="12" fill="#F9F0D9" stroke="#76570C" stroke-width="3"/>
+<path d="M41.5 410V318a10.5 10.5 0 0 1 10.5 -10.5H240a10.5 10.5 0 0 1 10.5 10.5V410z" fill="#FFFFFF"/>
+<path d="M42 410L250 410" stroke="#76570C" stroke-width="2" stroke-linecap="round" fill="none"/>
+<circle cx="67" cy="334" r="19" fill="#2A2023" stroke="none" stroke-width="0"/>
+<text x="67" y="341" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">1</text>
+<text x="94" y="341" class="h b" font-size="20" fill="#8E2445" data-w="152">setup</text>
+<text x="54" y="374" class="h" font-size="18" fill="#8E2445" data-w="190">first word: setup</text>
+<text x="54" y="438" class="s" font-size="18" fill="#2A2023" data-w="196">init makes two files</text>
+<text x="54" y="462" class="s" font-size="18" fill="#2A2023" data-w="196">with samples, says</text>
+<text x="54" y="486" class="s" font-size="18" fill="#2A2023" data-w="196">how to remove them.</text>
+<text x="54" y="510" class="s" font-size="18" fill="#2A2023" data-w="196">A file already there</text>
+<text x="54" y="534" class="s" font-size="18" fill="#2A2023" data-w="196">is kept.</text>
+<text x="48" y="567" class="s b" font-size="18" fill="#76570C" data-w="66">writes</text>
+<rect x="48" y="576" width="185.44" height="30" rx="5" fill="#76570C" stroke="#76570C" stroke-width="2"/>
+<text x="140.72" y="597" class="m" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="179.44">taste-profile.md</text>
+<rect x="48" y="611" width="163.76" height="30" rx="5" fill="#76570C" stroke="#76570C" stroke-width="2"/>
+<text x="129.88" y="632" class="m" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="157.76">home-cellar.md</text>
+<rect x="76" y="648" width="140" height="30" rx="15" fill="#2A2023" stroke="#2A2023" stroke-width="2"/>
+<text x="146" y="669" class="s b" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="126">end</text>
+<path d="M373 284V303" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<rect x="267" y="306" width="212" height="384" rx="12" fill="#E1F0F2" stroke="#1B5F6D" stroke-width="3"/>
+<path d="M268.5 410V318a10.5 10.5 0 0 1 10.5 -10.5H467a10.5 10.5 0 0 1 10.5 10.5V410z" fill="#FFFFFF"/>
+<path d="M269 410L477 410" stroke="#1B5F6D" stroke-width="2" stroke-linecap="round" fill="none"/>
+<circle cx="294" cy="334" r="19" fill="#2A2023" stroke="none" stroke-width="0"/>
+<text x="294" y="341" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">2</text>
+<text x="321" y="341" class="h b" font-size="20" fill="#8E2445" data-w="152">rate</text>
+<text x="281" y="374" class="h" font-size="18" fill="#8E2445" data-w="190">first word: rate, or</text>
+<text x="281" y="398" class="h" font-size="18" fill="#8E2445" data-w="190">a rating is reported</text>
+<text x="281" y="438" class="s" font-size="18" fill="#2A2023" data-w="196">Rates the wine, not</text>
+<text x="281" y="462" class="s" font-size="18" fill="#2A2023" data-w="196">the advice. Gives no</text>
+<text x="281" y="486" class="s" font-size="18" fill="#2A2023" data-w="196">suggestions.</text>
+<text x="281" y="534" class="m" font-size="18" fill="#8E2445" data-w="196">/wine-assistant</text>
+<text x="281" y="558" class="m" font-size="18" fill="#8E2445" data-w="196">rate Blue Door</text>
+<text x="281" y="582" class="m" font-size="18" fill="#8E2445" data-w="196">2021 4.2</text>
+<rect x="303" y="648" width="140" height="30" rx="15" fill="#FFFFFF" stroke="#2A2023" stroke-width="2"/>
+<text x="373" y="669" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="126">go on below</text>
+<path d="M600 284V303" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<rect x="494" y="306" width="212" height="384" rx="12" fill="#F9F0D9" stroke="#76570C" stroke-width="3"/>
+<path d="M495.5 410V318a10.5 10.5 0 0 1 10.5 -10.5H694a10.5 10.5 0 0 1 10.5 10.5V410z" fill="#FFFFFF"/>
+<path d="M496 410L704 410" stroke="#76570C" stroke-width="2" stroke-linecap="round" fill="none"/>
+<circle cx="521" cy="334" r="19" fill="#2A2023" stroke="none" stroke-width="0"/>
+<text x="521" y="341" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">3</text>
+<text x="548" y="341" class="h b" font-size="20" fill="#8E2445" data-w="152">0 to 5</text>
+<text x="508" y="374" class="h" font-size="18" fill="#8E2445" data-w="190">only a number, right</text>
+<text x="508" y="398" class="h" font-size="18" fill="#8E2445" data-w="190">after a suggestion</text>
+<text x="508" y="438" class="s" font-size="18" fill="#2A2023" data-w="196">Score and comment</text>
+<text x="508" y="462" class="s" font-size="18" fill="#2A2023" data-w="196">join the last advice,</text>
+<text x="508" y="486" class="s" font-size="18" fill="#2A2023" data-w="196">one line confirms it.</text>
+<text x="508" y="534" class="m" font-size="18" fill="#8E2445" data-w="196">/wine-assistant</text>
+<text x="508" y="558" class="m" font-size="18" fill="#8E2445" data-w="196">4 good match</text>
+<text x="502" y="591" class="s b" font-size="18" fill="#76570C" data-w="66">writes</text>
+<rect x="502" y="600" width="196.28" height="30" rx="5" fill="#76570C" stroke="#76570C" stroke-width="2"/>
+<text x="600.14" y="621" class="m" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="190.28">suggestions.jsonl</text>
+<rect x="530" y="648" width="140" height="30" rx="15" fill="#2A2023" stroke="#2A2023" stroke-width="2"/>
+<text x="600" y="669" class="s b" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="126">end</text>
+<path d="M827 284V303" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<rect x="721" y="306" width="212" height="384" rx="12" fill="#E1F0F2" stroke="#1B5F6D" stroke-width="3"/>
+<path d="M722.5 410V318a10.5 10.5 0 0 1 10.5 -10.5H921a10.5 10.5 0 0 1 10.5 10.5V410z" fill="#FFFFFF"/>
+<path d="M723 410L931 410" stroke="#1B5F6D" stroke-width="2" stroke-linecap="round" fill="none"/>
+<circle cx="748" cy="334" r="19" fill="#2A2023" stroke="none" stroke-width="0"/>
+<text x="748" y="341" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">4</text>
+<text x="775" y="341" class="h b" font-size="20" fill="#8E2445" data-w="152">In the glass</text>
+<text x="735" y="374" class="h" font-size="18" fill="#8E2445" data-w="190">a glass, one wine or</text>
+<text x="735" y="398" class="h" font-size="18" fill="#8E2445" data-w="190">a taste, no menu</text>
+<text x="735" y="438" class="s" font-size="18" fill="#2A2023" data-w="196">Two or three points:</text>
+<text x="735" y="462" class="s" font-size="18" fill="#2A2023" data-w="196">where felt, its cause,</text>
+<text x="735" y="486" class="s" font-size="18" fill="#2A2023" data-w="196">typical for what.</text>
+<text x="735" y="510" class="s" font-size="18" fill="#2A2023" data-w="196">If it helps, one thing</text>
+<text x="735" y="534" class="s" font-size="18" fill="#2A2023" data-w="196">to do now. Then the</text>
+<text x="735" y="558" class="s" font-size="18" fill="#2A2023" data-w="196">rate line.</text>
+<text x="735" y="582" class="s" font-size="18" fill="#2A2023" data-w="196">Nothing is written.</text>
+<rect x="757" y="648" width="140" height="30" rx="15" fill="#2A2023" stroke="#2A2023" stroke-width="2"/>
+<text x="827" y="669" class="s b" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="126">end</text>
+<path d="M1054 284V303" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<rect x="948" y="306" width="212" height="384" rx="12" fill="#E1F0F2" stroke="#1B5F6D" stroke-width="3"/>
+<path d="M949.5 410V318a10.5 10.5 0 0 1 10.5 -10.5H1148a10.5 10.5 0 0 1 10.5 10.5V410z" fill="#FFFFFF"/>
+<path d="M950 410L1158 410" stroke="#1B5F6D" stroke-width="2" stroke-linecap="round" fill="none"/>
+<circle cx="975" cy="334" r="19" fill="#2A2023" stroke="none" stroke-width="0"/>
+<text x="975" y="341" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">5</text>
+<text x="1002" y="341" class="h b" font-size="20" fill="#8E2445" data-w="152">Anything else</text>
+<text x="962" y="374" class="h" font-size="18" fill="#8E2445" data-w="190">a menu as photo,</text>
+<text x="962" y="398" class="h" font-size="18" fill="#8E2445" data-w="190">link or text</text>
+<text x="962" y="438" class="s" font-size="18" fill="#2A2023" data-w="196">Up to three wines,</text>
+<text x="962" y="462" class="s" font-size="18" fill="#2A2023" data-w="196">chosen by the user&#x27;s</text>
+<text x="962" y="486" class="s" font-size="18" fill="#2A2023" data-w="196">own notes.</text>
+<text x="962" y="534" class="m" font-size="18" fill="#8E2445" data-w="196">/wine-assistant</text>
+<text x="962" y="558" class="m" font-size="18" fill="#8E2445" data-w="196">[photo of a menu]</text>
+<rect x="984" y="648" width="140" height="30" rx="15" fill="#FFFFFF" stroke="#2A2023" stroke-width="2"/>
+<text x="1054" y="669" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="126">go on below</text>
+<path d="M373 692V721" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<path d="M1054 692V721" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<rect x="40" y="724" width="552" height="2388" rx="14" fill="#FDFBF7" stroke="#D9D1C5" stroke-width="2"/>
+<rect x="608" y="724" width="552" height="2388" rx="14" fill="#FDFBF7" stroke="#D9D1C5" stroke-width="2"/>
+<circle cx="75" cy="756" r="19" fill="#2A2023" stroke="none" stroke-width="0"/>
+<text x="75" y="763" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">2</text>
+<text x="104" y="764" class="h b" font-size="24" fill="#2A2023" data-w="440">Rating a wine</text>
+<rect x="80" y="790" width="496" height="92" rx="9" fill="#E1F0F2" stroke="#1B5F6D" stroke-width="3"/>
+<text x="94" y="817" class="s" font-size="18" fill="#2A2023" data-w="472">Take the line apart</text>
+<text x="94" y="841" class="s" font-size="18" fill="#2A2023" data-w="472">The note follows “ - ”, the rightmost valid number</text>
+<text x="94" y="865" class="s" font-size="18" fill="#2A2023" data-w="472">is the rating. The place goes into the note.</text>
+<path d="M196 884V911" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<path d="M100 914H292L312 946L292 978H100L80 946z" fill="#FFFFFF" stroke="#2A2023" stroke-width="3" stroke-linejoin="round"/>
+<text x="196" y="940" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="200">Wine and rating</text>
+<text x="196" y="964" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="200">understandable?</text>
+<path d="M312 946H353" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<text x="333" y="937" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="46">no</text>
+<rect x="356" y="912" width="220" height="68" rx="9" fill="#FAE8ED" stroke="#8E2445" stroke-width="3"/>
+<text x="370" y="939" class="s" font-size="18" fill="#2A2023" data-w="196">Ask the user:</text>
+<text x="370" y="963" class="s" font-size="18" fill="#2A2023" data-w="196">which wine or rating?</text>
+<path d="M196 980V1007" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<text x="208" y="999" class="s b" font-size="18" fill="#2A2023" data-w="300">yes</text>
+<rect x="80" y="1010" width="496" height="106" rx="9" fill="#E1F0F2" stroke="#1B5F6D" stroke-width="3"/>
+<text x="94" y="1037" class="s" font-size="18" fill="#2A2023" data-w="472">Find the wine: cellar, then ledger, then web</text>
+<text x="94" y="1061" class="s" font-size="18" fill="#2A2023" data-w="472">Not found: unknown. Guessed from a photo: noted.</text>
+<text x="94" y="1095" class="s b" font-size="18" fill="#1B5F6D" data-w="66">reads</text>
+<rect x="156" y="1074" width="163.76" height="30" rx="5" fill="#FFFFFF" stroke="#1B5F6D" stroke-width="2"/>
+<text x="237.88" y="1095" class="m" font-size="18" fill="#1B5F6D" text-anchor="middle" data-w="157.76">home-cellar.md</text>
+<rect x="326.76" y="1074" width="185.44" height="30" rx="5" fill="#FFFFFF" stroke="#1B5F6D" stroke-width="2"/>
+<text x="419.48" y="1095" class="m" font-size="18" fill="#1B5F6D" text-anchor="middle" data-w="179.44">taste-profile.md</text>
+<path d="M196 1118V1145" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<path d="M100 1148H292L312 1180L292 1212H100L80 1180z" fill="#FFFFFF" stroke="#2A2023" stroke-width="3" stroke-linejoin="round"/>
+<text x="196" y="1174" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="200">Could it be two</text>
+<text x="196" y="1198" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="200">ledger wines?</text>
+<path d="M312 1180H353" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<text x="333" y="1171" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="46">yes</text>
+<rect x="356" y="1146" width="220" height="68" rx="9" fill="#FAE8ED" stroke="#8E2445" stroke-width="3"/>
+<text x="370" y="1173" class="s" font-size="18" fill="#2A2023" data-w="196">Ask the user:</text>
+<text x="370" y="1197" class="s" font-size="18" fill="#2A2023" data-w="196">which of the two?</text>
+<path d="M196 1214V1241" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<text x="208" y="1233" class="s b" font-size="18" fill="#2A2023" data-w="300">no</text>
+<rect x="80" y="1244" width="496" height="336" rx="10" fill="#FFFFFF" stroke="#2A2023" stroke-width="3"/>
+<text x="96" y="1276" class="s b" font-size="19" fill="#2A2023" data-w="460">Which command? What the ledger shows:</text>
+<text x="96" y="1314" class="s" font-size="18" fill="#2A2023" data-w="290">not in the ledger</text>
+<path d="M374 1308H394" fill="none" stroke="#62585A" stroke-width="2" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<rect x="398" y="1292" width="166" height="32" rx="16" fill="#76570C" stroke="#76570C" stroke-width="2"/>
+<text x="481" y="1314" class="m" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="156">add</text>
+<text x="96" y="1354" class="s" font-size="18" fill="#2A2023" data-w="290">there already, tasted again</text>
+<path d="M374 1348H394" fill="none" stroke="#62585A" stroke-width="2" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<rect x="398" y="1332" width="166" height="32" rx="16" fill="#76570C" stroke="#76570C" stroke-width="2"/>
+<text x="481" y="1354" class="m" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="156">retaste</text>
+<text x="96" y="1394" class="s" font-size="18" fill="#2A2023" data-w="290">old rating wrong</text>
+<path d="M374 1388H394" fill="none" stroke="#62585A" stroke-width="2" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<rect x="398" y="1372" width="166" height="32" rx="16" fill="#76570C" stroke="#76570C" stroke-width="2"/>
+<text x="481" y="1394" class="m" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="156">correct</text>
+<text x="96" y="1434" class="s" font-size="18" fill="#2A2023" data-w="290">only a note, or same day again</text>
+<path d="M374 1428H394" fill="none" stroke="#62585A" stroke-width="2" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<rect x="398" y="1412" width="166" height="32" rx="16" fill="#76570C" stroke="#76570C" stroke-width="2"/>
+<text x="481" y="1434" class="m" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="156">note</text>
+<text x="96" y="1474" class="s" font-size="18" fill="#2A2023" data-w="290">old note wrong</text>
+<path d="M374 1468H394" fill="none" stroke="#62585A" stroke-width="2" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<rect x="398" y="1452" width="166" height="32" rx="16" fill="#76570C" stroke="#76570C" stroke-width="2"/>
+<text x="481" y="1474" class="m" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="156">correct --note</text>
+<text x="96" y="1514" class="s" font-size="18" fill="#2A2023" data-w="290">new rating and one more note</text>
+<path d="M374 1508H394" fill="none" stroke="#62585A" stroke-width="2" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<rect x="398" y="1492" width="166" height="32" rx="16" fill="#76570C" stroke="#76570C" stroke-width="2"/>
+<text x="481" y="1514" class="m" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="156">correct, note</text>
+<text x="96" y="1554" class="s" font-size="18" fill="#2A2023" data-w="290">wrong grape, colour or date</text>
+<path d="M374 1548H394" fill="none" stroke="#62585A" stroke-width="2" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<rect x="398" y="1532" width="166" height="32" rx="16" fill="#FFFFFF" stroke="#5C636F" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="481" y="1554" class="m" font-size="18" fill="#5C636F" text-anchor="middle" data-w="156">by hand, end</text>
+<path d="M196 1582V1609" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<rect x="80" y="1612" width="496" height="106" rx="9" fill="#F9F0D9" stroke="#76570C" stroke-width="3"/>
+<text x="94" y="1639" class="s" font-size="18" fill="#2A2023" data-w="472">First with --dry-run, then for real</text>
+<text x="94" y="1663" class="s" font-size="18" fill="#2A2023" data-w="472">Backs up, writes, runs check by itself</text>
+<text x="94" y="1697" class="s b" font-size="18" fill="#76570C" data-w="66">writes</text>
+<rect x="156" y="1676" width="185.44" height="30" rx="5" fill="#76570C" stroke="#76570C" stroke-width="2"/>
+<text x="248.72" y="1697" class="m" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="179.44">taste-profile.md</text>
+<rect x="348.44" y="1676" width="98.72" height="30" rx="5" fill="#76570C" stroke="#76570C" stroke-width="2"/>
+<text x="397.8" y="1697" class="m" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="92.72">backups/</text>
+<path d="M196 1720V1747" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<path d="M100 1750H292L312 1782L292 1814H100L80 1782z" fill="#FFFFFF" stroke="#2A2023" stroke-width="3" stroke-linejoin="round"/>
+<text x="196" y="1788" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="200">Exit code 0?</text>
+<path d="M312 1782H560" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round"/>
+<text x="342" y="1773" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="40">yes</text>
+<path d="M196 1816V1843" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<text x="208" y="1835" class="s b" font-size="18" fill="#2A2023" data-w="300">no</text>
+<rect x="80" y="1846" width="460" height="318" rx="10" fill="#FFFFFF" stroke="#76570C" stroke-width="3"/>
+<rect x="92" y="1856" width="30" height="28" rx="6" fill="#76570C" stroke="none" stroke-width="0"/>
+<text x="107" y="1877" class="m b" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="24">2</text>
+<text x="134" y="1877" class="s" font-size="18" fill="#2A2023" data-w="170">bad value</text>
+<path d="M286 1870H308" fill="none" stroke="#62585A" stroke-width="2" stroke-linejoin="round" marker-end="url(#ok-62585A)"/>
+<text x="320" y="1877" class="s b" font-size="18" fill="#2A2023" data-w="214">fix it, repeat</text>
+<rect x="92" y="1892" width="30" height="28" rx="6" fill="#76570C" stroke="none" stroke-width="0"/>
+<text x="107" y="1913" class="m b" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="24">3</text>
+<text x="134" y="1913" class="s" font-size="18" fill="#2A2023" data-w="170">other spelling</text>
+<path d="M286 1906H308" fill="none" stroke="#62585A" stroke-width="2" stroke-linejoin="round" marker-end="url(#ok-62585A)"/>
+<text x="320" y="1913" class="s b" font-size="18" fill="#2A2023" data-w="214">retaste, ledger name</text>
+<rect x="92" y="1928" width="30" height="28" rx="6" fill="#76570C" stroke="none" stroke-width="0"/>
+<text x="107" y="1949" class="m b" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="24">3</text>
+<text x="134" y="1949" class="s" font-size="18" fill="#2A2023" data-w="170">similar, not sure</text>
+<path d="M286 1942H308" fill="none" stroke="#62585A" stroke-width="2" stroke-linejoin="round" marker-end="url(#ok-62585A)"/>
+<text x="320" y="1949" class="s b" font-size="18" fill="#2A2023" data-w="214">--allow-similar</text>
+<rect x="92" y="1964" width="30" height="28" rx="6" fill="#76570C" stroke="none" stroke-width="0"/>
+<text x="107" y="1985" class="m b" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="24">3</text>
+<text x="134" y="1985" class="s" font-size="18" fill="#2A2023" data-w="170">none, but similar</text>
+<path d="M286 1978H308" fill="none" stroke="#62585A" stroke-width="2" stroke-linejoin="round" marker-end="url(#ok-62585A)"/>
+<text x="320" y="1985" class="s b" font-size="18" fill="#2A2023" data-w="214">its name, or add</text>
+<rect x="92" y="2000" width="30" height="28" rx="6" fill="#76570C" stroke="none" stroke-width="0"/>
+<text x="107" y="2021" class="m b" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="24">3</text>
+<text x="134" y="2021" class="s" font-size="18" fill="#2A2023" data-w="170">several match</text>
+<path d="M286 2014H308" fill="none" stroke="#62585A" stroke-width="2" stroke-linejoin="round" marker-end="url(#ok-62585A)"/>
+<text x="320" y="2021" class="s b" font-size="18" fill="#2A2023" data-w="214">name maker or date</text>
+<rect x="92" y="2036" width="30" height="28" rx="6" fill="#76570C" stroke="none" stroke-width="0"/>
+<text x="107" y="2057" class="m b" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="24">5</text>
+<text x="134" y="2057" class="s" font-size="18" fill="#2A2023" data-w="170">not in the ledger</text>
+<path d="M286 2050H308" fill="none" stroke="#62585A" stroke-width="2" stroke-linejoin="round" marker-end="url(#ok-62585A)"/>
+<text x="320" y="2057" class="s b" font-size="18" fill="#2A2023" data-w="214">similar name, or add</text>
+<rect x="92" y="2084" width="30" height="28" rx="6" fill="#2A2023" stroke="none" stroke-width="0"/>
+<text x="107" y="2105" class="m b" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="24">4</text>
+<text x="134" y="2105" class="s" font-size="18" fill="#2A2023" data-w="170">file refused</text>
+<path d="M286 2098H308" fill="none" stroke="#62585A" stroke-width="2" stroke-linejoin="round" marker-end="url(#ok-62585A)"/>
+<text x="320" y="2105" class="s b" font-size="18" fill="#2A2023" data-w="214">tell the user</text>
+<rect x="92" y="2120" width="30" height="28" rx="6" fill="#2A2023" stroke="none" stroke-width="0"/>
+<text x="107" y="2141" class="m b" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="24">6</text>
+<text x="134" y="2141" class="s" font-size="18" fill="#2A2023" data-w="170">file shape wrong</text>
+<path d="M286 2134H308" fill="none" stroke="#62585A" stroke-width="2" stroke-linejoin="round" marker-end="url(#ok-62585A)"/>
+<text x="320" y="2141" class="s b" font-size="18" fill="#2A2023" data-w="214">stop, tell the user</text>
+<path d="M92 2075L528 2075" stroke="#D9D1C5" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M78 1956H67V1642H77" fill="none" stroke="#76570C" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-76570C)"/>
+<text x="60" y="1839" class="s b" font-size="18" fill="#76570C" text-anchor="middle" transform="rotate(-90 60 1839)" data-w="80">repeat</text>
+<path d="M560 1782V2188H196V2213" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<path d="M100 2216H292L312 2248L292 2280H100L80 2248z" fill="#FFFFFF" stroke="#2A2023" stroke-width="3" stroke-linejoin="round"/>
+<text x="196" y="2242" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="200">New tasting from</text>
+<text x="196" y="2266" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="200">a bottle at home?</text>
+<path d="M312 2248H353" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<text x="333" y="2239" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="46">no</text>
+<rect x="356" y="2204" width="220" height="92" rx="9" fill="#ECEEF1" stroke="#5C636F" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="370" y="2231" class="s" font-size="18" fill="#2A2023" data-w="196">Bottle count stays.</text>
+<text x="370" y="2255" class="s" font-size="18" fill="#2A2023" data-w="196">Listed there: an info</text>
+<text x="370" y="2279" class="s" font-size="18" fill="#2A2023" data-w="196">line says so</text>
+<path d="M196 2282V2309" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<text x="208" y="2301" class="s b" font-size="18" fill="#2A2023" data-w="300">yes</text>
+<rect x="80" y="2312" width="460" height="130" rx="9" fill="#E1F0F2" stroke="#1B5F6D" stroke-width="3"/>
+<text x="94" y="2339" class="s" font-size="18" fill="#2A2023" data-w="436">One fewer: card, Quick reference, Summary</text>
+<text x="94" y="2363" class="s" font-size="18" fill="#2A2023" data-w="436">Last one: card and line go, rest renumbered</text>
+<text x="94" y="2387" class="s" font-size="18" fill="#2A2023" data-w="436">New row at the end of Opened bottles</text>
+<text x="94" y="2421" class="s b" font-size="18" fill="#1B5F6D" data-w="66">writes</text>
+<rect x="156" y="2400" width="163.76" height="30" rx="5" fill="#1B5F6D" stroke="#1B5F6D" stroke-width="2"/>
+<text x="237.88" y="2421" class="m" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="157.76">home-cellar.md</text>
+<path d="M560 2298V2456H201" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<path d="M196 2444V2483" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<path d="M100 2486H292L312 2518L292 2550H100L80 2518z" fill="#FFFFFF" stroke="#2A2023" stroke-width="3" stroke-linejoin="round"/>
+<text x="196" y="2512" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="200">New tasting, and</text>
+<text x="196" y="2536" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="200">technique known?</text>
+<path d="M312 2518H353" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<text x="333" y="2509" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="46">no</text>
+<rect x="356" y="2484" width="220" height="68" rx="9" fill="#ECEEF1" stroke="#5C636F" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="370" y="2511" class="s" font-size="18" fill="#2A2023" data-w="196">Skipped. Corrected:</text>
+<text x="370" y="2535" class="s" font-size="18" fill="#2A2023" data-w="196">Style signals again</text>
+<path d="M196 2552V2579" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<text x="208" y="2571" class="s b" font-size="18" fill="#2A2023" data-w="300">yes</text>
+<rect x="80" y="2582" width="460" height="130" rx="9" fill="#E1F0F2" stroke="#1B5F6D" stroke-width="3"/>
+<text x="94" y="2609" class="s" font-size="18" fill="#2A2023" data-w="436">New row in Technique log, from home or not</text>
+<text x="94" y="2633" class="s" font-size="18" fill="#2A2023" data-w="436">Three or more rows for it:</text>
+<text x="94" y="2657" class="s" font-size="18" fill="#2A2023" data-w="436">its Style signals line is written again</text>
+<text x="94" y="2691" class="s b" font-size="18" fill="#1B5F6D" data-w="66">writes</text>
+<rect x="156" y="2670" width="163.76" height="30" rx="5" fill="#1B5F6D" stroke="#1B5F6D" stroke-width="2"/>
+<text x="237.88" y="2691" class="m" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="157.76">home-cellar.md</text>
+<path d="M560 2542V2726H201" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<path d="M196 2714V2753" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<path d="M100 2756H292L312 2788L292 2820H100L80 2788z" fill="#FFFFFF" stroke="#2A2023" stroke-width="3" stroke-linejoin="round"/>
+<text x="196" y="2794" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="200">Is check clean?</text>
+<path d="M312 2788H353" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<text x="333" y="2779" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="46">no</text>
+<rect x="356" y="2754" width="220" height="68" rx="9" fill="#E1F0F2" stroke="#1B5F6D" stroke-width="3"/>
+<text x="370" y="2781" class="s" font-size="18" fill="#2A2023" data-w="196">Say what was written</text>
+<text x="370" y="2805" class="s" font-size="18" fill="#2A2023" data-w="196">and what was not</text>
+<path d="M196 2822V2849" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<text x="208" y="2841" class="s b" font-size="18" fill="#2A2023" data-w="300">yes</text>
+<rect x="80" y="2852" width="496" height="68" rx="9" fill="#E1F0F2" stroke="#1B5F6D" stroke-width="3"/>
+<text x="94" y="2879" class="s" font-size="18" fill="#2A2023" data-w="472">Confirm in one line: rating, cellar, technique</text>
+<text x="94" y="2903" class="s" font-size="18" fill="#2A2023" data-w="472">Note names a sensation: one line explains it</text>
+<path d="M196 2922V2949" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<path d="M100 2952H292L312 2984L292 3016H100L80 2984z" fill="#FFFFFF" stroke="#2A2023" stroke-width="3" stroke-linejoin="round"/>
+<text x="196" y="2978" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="200">Should a grape</text>
+<text x="196" y="3002" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="200">change its list?</text>
+<path d="M312 2984H353" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<text x="333" y="2975" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="46">yes</text>
+<rect x="356" y="2950" width="220" height="68" rx="9" fill="#E1F0F2" stroke="#1B5F6D" stroke-width="3"/>
+<text x="370" y="2977" class="s" font-size="18" fill="#2A2023" data-w="196">Propose it only.</text>
+<text x="370" y="3001" class="s" font-size="18" fill="#2A2023" data-w="196">The user decides</text>
+<path d="M196 3018V3045" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<text x="208" y="3037" class="s b" font-size="18" fill="#2A2023" data-w="300">no</text>
+<rect x="136" y="3048" width="120" height="36" rx="18" fill="#2A2023" stroke="none" stroke-width="0"/>
+<text x="196" y="3073" class="s b" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="100">end</text>
+<circle cx="643" cy="756" r="19" fill="#2A2023" stroke="none" stroke-width="0"/>
+<text x="643" y="763" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">5</text>
+<text x="672" y="764" class="h b" font-size="24" fill="#2A2023" data-w="440">From a menu to three wines</text>
+<rect x="624" y="790" width="520" height="106" rx="9" fill="#F9F0D9" stroke="#76570C" stroke-width="3"/>
+<text x="638" y="817" class="m b" font-size="18" fill="#2A2023" data-w="496">show taste and suggest-recent</text>
+<text x="638" y="841" class="s" font-size="18" fill="#2A2023" data-w="496">Lists, regions, blend rule, ledger, earlier advice</text>
+<text x="638" y="875" class="s b" font-size="18" fill="#76570C" data-w="66">reads</text>
+<rect x="700" y="854" width="185.44" height="30" rx="5" fill="#FFFFFF" stroke="#76570C" stroke-width="2"/>
+<text x="792.72" y="875" class="m" font-size="18" fill="#76570C" text-anchor="middle" data-w="179.44">taste-profile.md</text>
+<rect x="892.44" y="854" width="196.28" height="30" rx="5" fill="#FFFFFF" stroke="#76570C" stroke-width="2"/>
+<text x="990.58" y="875" class="m" font-size="18" fill="#76570C" text-anchor="middle" data-w="190.28">suggestions.jsonl</text>
+<path d="M740 898V925" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<path d="M644 928H836L856 960L836 992H644L624 960z" fill="#FFFFFF" stroke="#2A2023" stroke-width="3" stroke-linejoin="round"/>
+<text x="740" y="966" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="200">Kind of menu?</text>
+<path d="M740 994V1012M688 1032V1012H1030" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round"/>
+<path d="M688 1012V1032" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<path d="M818 1012V1032" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<path d="M1030 1012V1046" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<rect x="624" y="1036" width="138" height="92" rx="9" fill="#E1F0F2" stroke="#1B5F6D" stroke-width="3"/>
+<text x="638" y="1063" class="s" font-size="18" fill="#2A2023" data-w="114">Photo:</text>
+<text x="638" y="1087" class="s" font-size="18" fill="#2A2023" data-w="114">marked if</text>
+<text x="638" y="1111" class="s" font-size="18" fill="#2A2023" data-w="114">unclear</text>
+<rect x="772" y="1036" width="92" height="92" rx="9" fill="#E1F0F2" stroke="#1B5F6D" stroke-width="3"/>
+<text x="786" y="1063" class="s" font-size="18" fill="#2A2023" data-w="68">Text:</text>
+<text x="786" y="1087" class="s" font-size="18" fill="#2A2023" data-w="68">used</text>
+<text x="786" y="1111" class="s" font-size="18" fill="#2A2023" data-w="68">as it is</text>
+<path d="M936 1050H1124L1144 1082L1124 1114H936L916 1082z" fill="#FFFFFF" stroke="#2A2023" stroke-width="3" stroke-linejoin="round"/>
+<text x="1030" y="1076" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="196">Link: does the</text>
+<text x="1030" y="1100" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="196">page list wines?</text>
+<path d="M1030 1116V1173" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<text x="1042" y="1135" class="s b" font-size="18" fill="#2A2023" data-w="300">no</text>
+<path d="M936 1176H1124L1144 1208L1124 1240H936L916 1208z" fill="#FFFFFF" stroke="#2A2023" stroke-width="3" stroke-linejoin="round"/>
+<text x="1030" y="1202" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="196">One search for the</text>
+<text x="1030" y="1226" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="196">same place: any?</text>
+<path d="M916 1082H888V1168" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round"/>
+<text x="902" y="1072" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="38">yes</text>
+<path d="M818 1130V1168M888 1168H740" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round"/>
+<path d="M916 1208H745" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<text x="832" y="1231" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="166">yes, and the</text>
+<text x="832" y="1255" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="166">source is told</text>
+<path d="M688 1130V1168H740" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round"/>
+<path d="M1030 1242V1275" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<text x="1042" y="1261" class="s b" font-size="18" fill="#2A2023" data-w="300">no</text>
+<rect x="916" y="1278" width="228" height="68" rx="9" fill="#FAE8ED" stroke="#8E2445" stroke-width="3"/>
+<text x="930" y="1305" class="s" font-size="18" fill="#2A2023" data-w="204">Ask the user:</text>
+<text x="930" y="1329" class="s" font-size="18" fill="#2A2023" data-w="204">a photo or the text?</text>
+<path d="M740 1168V1281" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<path d="M644 1284H836L856 1316L836 1348H644L624 1316z" fill="#FFFFFF" stroke="#2A2023" stroke-width="3" stroke-linejoin="round"/>
+<text x="740" y="1322" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="200">Is the grape given?</text>
+<text x="752" y="1369" class="s b" font-size="18" fill="#2A2023" data-w="40">yes</text>
+<path d="M856 1316H878V1418H897" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<text x="870" y="1307" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="26">no</text>
+<rect x="900" y="1386" width="244" height="68" rx="9" fill="#E1F0F2" stroke="#1B5F6D" stroke-width="3"/>
+<text x="914" y="1413" class="s" font-size="18" fill="#2A2023" data-w="220">Search for the grape</text>
+<text x="914" y="1437" class="s" font-size="18" fill="#2A2023" data-w="220">of this wine</text>
+<path d="M644 1492H836L856 1524L836 1556H644L624 1524z" fill="#FFFFFF" stroke="#2A2023" stroke-width="3" stroke-linejoin="round"/>
+<text x="740" y="1518" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="200">Is the grape</text>
+<text x="740" y="1542" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="200">known now?</text>
+<path d="M740 1350V1489" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<path d="M1022 1456V1468H745" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<path d="M856 1524H897" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<text x="877" y="1515" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="46">no</text>
+<rect x="900" y="1490" width="244" height="68" rx="9" fill="#ECEEF1" stroke="#5C636F" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="914" y="1517" class="s" font-size="18" fill="#2A2023" data-w="220">unknown: left out, it</text>
+<text x="914" y="1541" class="s" font-size="18" fill="#2A2023" data-w="220">cannot be checked</text>
+<path d="M740 1558V1585" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<text x="752" y="1577" class="s b" font-size="18" fill="#2A2023" data-w="300">yes</text>
+<rect x="624" y="1588" width="520" height="106" rx="9" fill="#E1F0F2" stroke="#1B5F6D" stroke-width="3"/>
+<text x="638" y="1615" class="s" font-size="18" fill="#2A2023" data-w="496">Match names: Tinto Fino counts as Tempranillo</text>
+<text x="638" y="1639" class="s" font-size="18" fill="#2A2023" data-w="496">Rosé: the red lists. Blend: the user&#x27;s blend rule</text>
+<text x="638" y="1673" class="s b" font-size="18" fill="#1B5F6D" data-w="66">reads</text>
+<rect x="700" y="1652" width="185.44" height="30" rx="5" fill="#FFFFFF" stroke="#1B5F6D" stroke-width="2"/>
+<text x="792.72" y="1673" class="m" font-size="18" fill="#1B5F6D" text-anchor="middle" data-w="179.44">taste-profile.md</text>
+<path d="M740 1696V1723" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<path d="M644 1726H836L856 1758L836 1790H644L624 1758z" fill="#FFFFFF" stroke="#2A2023" stroke-width="3" stroke-linejoin="round"/>
+<text x="740" y="1764" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="200">Disliked, neutral?</text>
+<path d="M856 1758H897" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<text x="877" y="1749" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="46">yes</text>
+<rect x="900" y="1736" width="244" height="44" rx="9" fill="#ECEEF1" stroke="#5C636F" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="914" y="1763" class="s" font-size="18" fill="#2A2023" data-w="220">Dropped</text>
+<path d="M740 1792V1833" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<text x="752" y="1811" class="s b" font-size="18" fill="#2A2023" data-w="300">no</text>
+<path d="M644 1836H836L856 1868L836 1900H644L624 1868z" fill="#FFFFFF" stroke="#2A2023" stroke-width="3" stroke-linejoin="round"/>
+<text x="740" y="1874" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="200">Is any wine left?</text>
+<path d="M856 1868H897" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<text x="877" y="1859" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="46">no</text>
+<rect x="900" y="1810" width="244" height="116" rx="9" fill="#E1F0F2" stroke="#1B5F6D" stroke-width="3"/>
+<text x="914" y="1837" class="s" font-size="18" fill="#2A2023" data-w="220">Unknown grape: one</text>
+<text x="914" y="1861" class="s" font-size="18" fill="#2A2023" data-w="220">at most, and marked.</text>
+<text x="914" y="1885" class="s" font-size="18" fill="#2A2023" data-w="220">All dropped: web picks,</text>
+<text x="914" y="1909" class="s" font-size="18" fill="#2A2023" data-w="220">with a plain warning</text>
+<path d="M740 1902V1937" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<text x="752" y="1921" class="s b" font-size="18" fill="#2A2023" data-w="300">yes</text>
+<rect x="624" y="1940" width="480" height="44" rx="9" fill="#E1F0F2" stroke="#1B5F6D" stroke-width="3"/>
+<text x="638" y="1967" class="s" font-size="18" fill="#2A2023" data-w="456">Rank: 1 want to try, 2 on no list, 3 loved</text>
+<path d="M740 1986V2013" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<path d="M644 2016H836L856 2048L836 2080H644L624 2048z" fill="#FFFFFF" stroke="#2A2023" stroke-width="3" stroke-linejoin="round"/>
+<text x="740" y="2042" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="200">Safe wine asked, or</text>
+<text x="740" y="2066" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="200">weak one forced?</text>
+<path d="M856 2048H897" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<text x="877" y="2039" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="46">yes</text>
+<rect x="900" y="2014" width="204" height="68" rx="9" fill="#ECEEF1" stroke="#5C636F" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="914" y="2041" class="s" font-size="18" fill="#2A2023" data-w="180">No variety rule</text>
+<text x="914" y="2065" class="s" font-size="18" fill="#2A2023" data-w="180">this time</text>
+<path d="M740 2082V2109" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<text x="752" y="2101" class="s b" font-size="18" fill="#2A2023" data-w="300">no</text>
+<rect x="624" y="2112" width="340" height="68" rx="9" fill="#E1F0F2" stroke="#1B5F6D" stroke-width="3"/>
+<text x="638" y="2139" class="s" font-size="18" fill="#2A2023" data-w="316">Variety: at most one loved grape,</text>
+<text x="638" y="2163" class="s" font-size="18" fill="#2A2023" data-w="316">at least two different grapes</text>
+<path d="M740 2182V2209" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<path d="M1030 2084V2209" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<rect x="624" y="2212" width="480" height="202" rx="9" fill="#E1F0F2" stroke="#1B5F6D" stroke-width="3"/>
+<text x="638" y="2239" class="s" font-size="18" fill="#2A2023" data-w="456">Equal wines? Tie-breakers, no reason to drop</text>
+<text x="638" y="2263" class="s" font-size="18" fill="#2A2023" data-w="456">Up: a preferred region</text>
+<text x="638" y="2287" class="s" font-size="18" fill="#2A2023" data-w="456">Down: a producer rated 3.0 or lower</text>
+<text x="638" y="2311" class="s" font-size="18" fill="#2A2023" data-w="456">Down: suggested before, not in the ledger</text>
+<text x="638" y="2335" class="s" font-size="18" fill="#2A2023" data-w="456">An earlier complaint counts and is named</text>
+<text x="638" y="2359" class="s" font-size="18" fill="#2A2023" data-w="456">An award is named with its year, or year unknown</text>
+<text x="638" y="2393" class="s b" font-size="18" fill="#1B5F6D" data-w="66">reads</text>
+<rect x="700" y="2372" width="185.44" height="30" rx="5" fill="#FFFFFF" stroke="#1B5F6D" stroke-width="2"/>
+<text x="792.72" y="2393" class="m" font-size="18" fill="#1B5F6D" text-anchor="middle" data-w="179.44">taste-profile.md</text>
+<rect x="892.44" y="2372" width="196.28" height="30" rx="5" fill="#FFFFFF" stroke="#1B5F6D" stroke-width="2"/>
+<text x="990.58" y="2393" class="m" font-size="18" fill="#1B5F6D" text-anchor="middle" data-w="190.28">suggestions.jsonl</text>
+<path d="M1126 1928V2431H745" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<path d="M740 2416V2457" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<path d="M644 2460H836L856 2492L836 2524H644L624 2492z" fill="#FFFFFF" stroke="#2A2023" stroke-width="3" stroke-linejoin="round"/>
+<text x="740" y="2486" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="200">Web fact: same</text>
+<text x="740" y="2510" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="200">maker, same wine?</text>
+<path d="M856 2492H897" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<text x="877" y="2483" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="46">no</text>
+<rect x="900" y="2470" width="244" height="44" rx="9" fill="#ECEEF1" stroke="#5C636F" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="914" y="2497" class="s" font-size="18" fill="#2A2023" data-w="220">Fact thrown away</text>
+<path d="M740 2526V2563" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<text x="752" y="2545" class="s b" font-size="18" fill="#2A2023" data-w="300">yes; another year is named</text>
+<path d="M644 2566H836L856 2598L836 2630H644L624 2598z" fill="#FFFFFF" stroke="#2A2023" stroke-width="3" stroke-linejoin="round"/>
+<text x="740" y="2592" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="200">Alcohol found for</text>
+<text x="740" y="2616" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="200">the chosen wines?</text>
+<path d="M856 2598H897" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<text x="877" y="2589" class="s b" font-size="18" fill="#2A2023" text-anchor="middle" data-w="46">no</text>
+<rect x="900" y="2564" width="244" height="68" rx="9" fill="#ECEEF1" stroke="#5C636F" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="914" y="2591" class="s" font-size="18" fill="#2A2023" data-w="220">unknown, not guessed,</text>
+<text x="914" y="2615" class="s" font-size="18" fill="#2A2023" data-w="220">no place in the order</text>
+<path d="M740 2632V2659" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<text x="752" y="2651" class="s b" font-size="18" fill="#2A2023" data-w="300">yes</text>
+<rect x="624" y="2662" width="480" height="92" rx="9" fill="#E1F0F2" stroke="#1B5F6D" stroke-width="3"/>
+<text x="638" y="2689" class="s" font-size="18" fill="#2A2023" data-w="456">From the menu, the producer&#x27;s or a shop&#x27;s page</text>
+<text x="638" y="2713" class="s" font-size="18" fill="#2A2023" data-w="456">Only in a search result: marked (?)</text>
+<text x="638" y="2737" class="s" font-size="18" fill="#2A2023" data-w="456">Sources differ: the producer&#x27;s, else a range (?)</text>
+<path d="M1126 2634V2783" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<path d="M740 2756V2783" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<rect x="624" y="2786" width="520" height="82" rx="9" fill="#F9F0D9" stroke="#76570C" stroke-width="3"/>
+<text x="638" y="2813" class="m b" font-size="18" fill="#2A2023" data-w="496">suggest-save, before the answer</text>
+<text x="638" y="2847" class="s b" font-size="18" fill="#76570C" data-w="66">writes</text>
+<rect x="700" y="2826" width="196.28" height="30" rx="5" fill="#76570C" stroke="#76570C" stroke-width="2"/>
+<text x="798.14" y="2847" class="m" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="190.28">suggestions.jsonl</text>
+<path d="M740 2870V2897" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<rect x="624" y="2900" width="520" height="92" rx="9" fill="#E1F0F2" stroke="#1B5F6D" stroke-width="3"/>
+<text x="638" y="2927" class="s" font-size="18" fill="#2A2023" data-w="496">The whole answer, as the last message</text>
+<text x="638" y="2951" class="s" font-size="18" fill="#2A2023" data-w="496">Wines, reasons, alcohol, drinking order, one tip</text>
+<text x="638" y="2975" class="s" font-size="18" fill="#2A2023" data-w="496">Under 1500 characters; too long: evidence goes first</text>
+<path d="M740 2994V3021" fill="none" stroke="#2A2023" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<rect x="624" y="3024" width="520" height="68" rx="9" fill="#FAE8ED" stroke="#8E2445" stroke-width="3"/>
+<text x="638" y="3051" class="s" font-size="18" fill="#2A2023" data-w="496">Later: /wine-assistant &lt;0-5&gt; [comment], route 3</text>
+<text x="638" y="3075" class="s" font-size="18" fill="#2A2023" data-w="496">After drinking: rate the wine, route 2</text>
+<rect x="40" y="3136" width="360" height="148" rx="10" fill="#E1F0F2" stroke="#1B5F6D" stroke-width="2"/>
+<text x="58" y="3168" class="h b" font-size="20" fill="#2A2023" data-w="330">No notes folder, or samples</text>
+<text x="58" y="3196" class="s" font-size="18" fill="#2A2023" data-w="334">No folder yet: init runs and the</text>
+<text x="58" y="3220" class="s" font-size="18" fill="#2A2023" data-w="334">work goes on with the samples.</text>
+<text x="58" y="3244" class="s" font-size="18" fill="#2A2023" data-w="334">An info line says so, also while</text>
+<text x="58" y="3268" class="s" font-size="18" fill="#2A2023" data-w="334">sample rows are still in the file.</text>
+<rect x="420" y="3136" width="360" height="148" rx="10" fill="#E1F0F2" stroke="#1B5F6D" stroke-width="2"/>
+<text x="438" y="3168" class="h b" font-size="20" fill="#2A2023" data-w="330">Three questions, no more</text>
+<text x="438" y="3196" class="s" font-size="18" fill="#2A2023" data-w="334">Only the three “Ask” boxes ask.</text>
+<text x="438" y="3220" class="s" font-size="18" fill="#2A2023" data-w="334">Any other gap: the most sensible</text>
+<text x="438" y="3244" class="s" font-size="18" fill="#2A2023" data-w="334">path, then an info line about it,</text>
+<text x="438" y="3268" class="s" font-size="18" fill="#2A2023" data-w="334">at most two lines in one answer.</text>
+<rect x="800" y="3136" width="360" height="148" rx="10" fill="#F9F0D9" stroke="#76570C" stroke-width="2"/>
+<text x="818" y="3168" class="h b" font-size="20" fill="#2A2023" data-w="330">Each write to the ledger</text>
+<text x="818" y="3196" class="s" font-size="18" fill="#2A2023" data-w="334">Wrong input is refused first.</text>
+<text x="818" y="3220" class="s" font-size="18" fill="#2A2023" data-w="334">Old file copied to backups/, new</text>
+<text x="818" y="3244" class="s" font-size="18" fill="#2A2023" data-w="334">one put in place in one step,</text>
+<text x="818" y="3268" class="s" font-size="18" fill="#2A2023" data-w="334">then check looks for mistakes.</text>
+<rect x="56" y="3308" width="1088" height="2" rx="0" fill="#D9D1C5" stroke="none" stroke-width="0"/>
+<text x="600" y="3340" class="s" font-size="17" fill="#62585A" text-anchor="middle" data-w="1088">© 2027 Serhat Kucukler (serhatkucukler) · CC BY 4.0 · github.com/serhatkucukler/wine-assistant</text>
+</svg>

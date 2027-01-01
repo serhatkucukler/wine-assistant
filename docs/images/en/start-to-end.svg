@@ -1,0 +1,281 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1156" width="1200" height="1156" role="img" aria-labelledby="t d">
+<title id="t">From the menu to the glass, and back to the book.</title>
+<desc id="d">A drawn wine room with two wooden shelves, a table and ten numbered steps in a loop. 1, in the middle: setup lays out the user&#x27;s own book, taste-profile.md. Left page: Riesling loved, Tempranillo to try, Malbec disliked. Right page, the ledger: Blue Door 4.2, highlighted as the new row, Harbour Red 4.0, Rainy Tuesday 3.7. An arrow marked start goes from the book to step 2. Top shelf, left to right. 2: a menu with Test Barrel, Blue Door and Paper Boat goes in, as photo, link or text. 3: glasses over an open book, the notes are read: lists, ledger, earlier advice. 4: two bunches of grapes, sorted: Tinto Fino is Tempranillo and stays, Malbec is struck through and out. 5: two bottles on a podium, ranked: Blue Door first, Paper Boat second. An arrow leads down to the table, which runs right to left. 6: a magnifying glass on a bottle, facts are looked up; alcohol unknown, not found and not guessed. 7: two bottles on a tray with an information card: saved, then told, up to three wines. 8: the user says 4, good match: the advice is scored 0 to 5. 9: a glass of red wine: the wine is rated 1.0 to 5.0, Blue Door gets 4.2. 10: a wine rack at home with one empty place, one bottle fewer if it came from home. A robot marks steps 3 to 7 as the work of the model. A thick arrow goes from the glass into the book, and another from the book up to step 3, marked next time.</desc>
+<style>
+.s { font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.h { font-family: Georgia, 'Times New Roman', serif; }
+.m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; }
+.b { font-weight: 700; }
+</style>
+<defs><marker id="ok-2A2023" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2A2023"/></marker><marker id="ok-8E2445" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8E2445"/></marker></defs>
+<rect width="1200" height="1156" rx="18" fill="#F8F5F0"/>
+<text x="56" y="88" class="h b" font-size="39" fill="#2A2023" data-w="1088">From the menu to the glass, and back to the book.</text>
+<text x="56" y="130" class="s" font-size="23" fill="#62585A" data-w="1088">/wine-assistant from start to end. Wines and ratings are invented.</text>
+<defs><clipPath id="oda"><rect x="40" y="158" width="1120" height="930" rx="16"/></clipPath></defs>
+<g clip-path="url(#oda)"><rect x="40" y="158" width="1120" height="930" fill="#F4E8D6"/><ellipse cx="590" cy="660" rx="520" ry="300" fill="#F5EAD9"/><ellipse cx="590" cy="660" rx="486" ry="276" fill="#F6ECDB"/><ellipse cx="590" cy="660" rx="452" ry="252" fill="#F7EEDE"/><ellipse cx="590" cy="660" rx="418" ry="228" fill="#F8F0E0"/><ellipse cx="590" cy="660" rx="384" ry="204" fill="#F9F2E3"/><ellipse cx="590" cy="660" rx="350" ry="180" fill="#FAF3E5"/><ellipse cx="590" cy="660" rx="316" ry="156" fill="#FBF5E7"/><rect x="40" y="990" width="1120" height="120" fill="#EBD3AC"/></g>
+<path d="M58 186C180 166 300 206 430 184S690 168 800 188S1040 200 1142 178" fill="none" stroke="#7C6A3C" stroke-width="4" stroke-linecap="round"/>
+<path d="M96 180C100 160 116 156 136 160C132 176 114 182 96 180z" fill="#8BA35C"/>
+<path d="M214 184C218 204 234 208 254 204C250 188 232 182 214 184z" fill="#6F8A45"/>
+<path d="M330 192C334 172 350 168 370 172C366 188 348 194 330 192z" fill="#8BA35C"/>
+<path d="M446 181C450 201 466 205 486 201C482 185 464 179 446 181z" fill="#6F8A45"/>
+<path d="M566 177C570 157 586 153 606 157C602 173 584 179 566 177z" fill="#8BA35C"/>
+<path d="M690 178C694 198 710 202 730 198C726 182 708 176 690 178z" fill="#6F8A45"/>
+<path d="M806 189C810 169 826 165 846 169C842 185 824 191 806 189z" fill="#8BA35C"/>
+<path d="M930 194C934 214 950 218 970 214C966 198 948 192 930 194z" fill="#6F8A45"/>
+<path d="M1050 190C1054 170 1070 166 1090 170C1086 186 1068 192 1050 190z" fill="#8BA35C"/>
+<circle cx="298" cy="198" r="8" fill="#6B2A58" stroke="#F4E8D6" stroke-width="1.5"/>
+<circle cx="314" cy="198" r="8" fill="#6B2A58" stroke="#F4E8D6" stroke-width="1.5"/>
+<circle cx="306" cy="211" r="8" fill="#6B2A58" stroke="#F4E8D6" stroke-width="1.5"/>
+<circle cx="740" cy="194" r="8" fill="#6B2A58" stroke="#F4E8D6" stroke-width="1.5"/>
+<circle cx="756" cy="194" r="8" fill="#6B2A58" stroke="#F4E8D6" stroke-width="1.5"/>
+<circle cx="748" cy="207" r="8" fill="#6B2A58" stroke="#F4E8D6" stroke-width="1.5"/>
+<circle cx="992" cy="206" r="8" fill="#6B2A58" stroke="#F4E8D6" stroke-width="1.5"/>
+<circle cx="1008" cy="206" r="8" fill="#6B2A58" stroke="#F4E8D6" stroke-width="1.5"/>
+<circle cx="1000" cy="219" r="8" fill="#6B2A58" stroke="#F4E8D6" stroke-width="1.5"/>
+<rect x="40" y="158" width="1120" height="930" rx="16" fill="none" stroke="#8A6238" stroke-width="3"/>
+<rect x="56" y="432" width="1088" height="46" rx="5" fill="#DDBB8B" stroke="#8A6238" stroke-width="3"/>
+<path d="M70 445.8L1084 445.8" stroke="#CDA673" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M70 465.12L994 465.12" stroke="#CDA673" stroke-width="2" stroke-linecap="round" fill="none"/>
+<rect x="72" y="436" width="222" height="38" rx="19" fill="#FFFFFF" stroke="#8A6238" stroke-width="2"/>
+<circle cx="91" cy="455" r="19" fill="#2A2023" stroke="none" stroke-width="0"/>
+<text x="91" y="462" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">2</text>
+<text x="119" y="462" class="h b" font-size="19" fill="#2A2023" data-w="164">Menu goes in</text>
+<rect x="350" y="436" width="222" height="38" rx="19" fill="#FFFFFF" stroke="#8A6238" stroke-width="2"/>
+<circle cx="369" cy="455" r="19" fill="#2A2023" stroke="none" stroke-width="0"/>
+<text x="369" y="462" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">3</text>
+<text x="397" y="462" class="h b" font-size="19" fill="#2A2023" data-w="164">Notes are read</text>
+<rect x="628" y="436" width="222" height="38" rx="19" fill="#FFFFFF" stroke="#8A6238" stroke-width="2"/>
+<circle cx="647" cy="455" r="19" fill="#2A2023" stroke="none" stroke-width="0"/>
+<text x="647" y="462" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">4</text>
+<text x="675" y="462" class="h b" font-size="19" fill="#2A2023" data-w="164">Grapes sorted</text>
+<rect x="906" y="436" width="222" height="38" rx="19" fill="#FFFFFF" stroke="#8A6238" stroke-width="2"/>
+<circle cx="925" cy="455" r="19" fill="#2A2023" stroke="none" stroke-width="0"/>
+<text x="925" y="462" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">5</text>
+<text x="953" y="462" class="h b" font-size="19" fill="#2A2023" data-w="164">Wines ranked</text>
+<path d="M300 455H337" fill="none" stroke="#2A2023" stroke-width="4" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<path d="M578 455H615" fill="none" stroke="#2A2023" stroke-width="4" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<path d="M856 455H893" fill="none" stroke="#2A2023" stroke-width="4" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<g transform="rotate(-3 183 330)">
+<rect x="95" y="230" width="176" height="196" rx="4" fill="#FFFDF8" stroke="#2A2023" stroke-width="3"/>
+<rect x="103" y="238" width="160" height="180" rx="2" fill="none" stroke="#8E2445" stroke-width="2"/>
+<text x="183" y="270" class="h b" font-size="20" fill="#8E2445" text-anchor="middle" data-w="120">MENU</text>
+<text x="183" y="312" class="h" font-size="20" fill="#2A2023" text-anchor="middle" data-w="140">Test Barrel</text>
+<text x="183" y="350" class="h" font-size="20" fill="#2A2023" text-anchor="middle" data-w="140">Blue Door</text>
+<text x="183" y="388" class="h" font-size="20" fill="#2A2023" text-anchor="middle" data-w="140">Paper Boat</text>
+</g>
+<text x="183" y="504" class="s" font-size="18" fill="#2A2023" text-anchor="middle" data-w="170">photo, link or text</text>
+<rect x="343" y="270" width="236" height="152" rx="8" fill="#8E2445" stroke="none" stroke-width="0"/>
+<path d="M351 262Q406.0 250 461.0 270V416Q406.0 396 351 408z" fill="#FFFFFF" stroke="#8E2445" stroke-width="3" stroke-linejoin="round"/>
+<path d="M571 262Q516.0 250 461.0 270V416Q516.0 396 571 408z" fill="#FFFFFF" stroke="#8E2445" stroke-width="3" stroke-linejoin="round"/>
+<path d="M367 292L445 292" stroke="#D9D1C5" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M367 314L439 314" stroke="#D9D1C5" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M367 336L445 336" stroke="#D9D1C5" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M367 358L439 358" stroke="#D9D1C5" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M367 380L445 380" stroke="#D9D1C5" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M479 292L557 292" stroke="#D9D1C5" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M479 314L551 314" stroke="#D9D1C5" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M479 336L557 336" stroke="#D9D1C5" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M479 358L551 358" stroke="#D9D1C5" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M479 380L557 380" stroke="#D9D1C5" stroke-width="5" stroke-linecap="round" fill="none"/>
+<circle cx="419" cy="338" r="34" fill="#E1F0F2" stroke="#1B5F6D" stroke-width="6"/>
+<circle cx="503" cy="338" r="34" fill="#E1F0F2" stroke="#1B5F6D" stroke-width="6"/>
+<path d="M453 334q8 -10 16 0M385 332l-26 -18M537 332l26 -18" fill="none" stroke="#1B5F6D" stroke-width="6" stroke-linejoin="round"/>
+<text x="461" y="504" class="s" font-size="18" fill="#2A2023" text-anchor="middle" data-w="200">lists, ledger, advice</text>
+<path d="M681 272q30 -26 48 -2q-22 20 -48 2z" fill="#5F7A3A"/>
+<path d="M681 258L681 280" stroke="#2A2023" stroke-width="5" stroke-linecap="round" fill="none"/>
+<circle cx="646.5" cy="290" r="13" fill="#6B2A58" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="669.5" cy="290" r="13" fill="#6B2A58" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="692.5" cy="290" r="13" fill="#6B2A58" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="715.5" cy="290" r="13" fill="#6B2A58" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="658" cy="308" r="13" fill="#6B2A58" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="681" cy="308" r="13" fill="#6B2A58" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="704" cy="308" r="13" fill="#6B2A58" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="646.5" cy="326" r="13" fill="#6B2A58" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="669.5" cy="326" r="13" fill="#6B2A58" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="692.5" cy="326" r="13" fill="#6B2A58" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="715.5" cy="326" r="13" fill="#6B2A58" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="658" cy="344" r="13" fill="#6B2A58" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="681" cy="344" r="13" fill="#6B2A58" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="704" cy="344" r="13" fill="#6B2A58" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="669.5" cy="362" r="13" fill="#6B2A58" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="692.5" cy="362" r="13" fill="#6B2A58" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="681" cy="380" r="13" fill="#6B2A58" stroke="#FFFFFF" stroke-width="2"/>
+<path d="M797 272q30 -26 48 -2q-22 20 -48 2z" fill="#5F7A3A"/>
+<path d="M797 258L797 280" stroke="#2A2023" stroke-width="5" stroke-linecap="round" fill="none"/>
+<circle cx="762.5" cy="290" r="13" fill="#9A8F86" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="785.5" cy="290" r="13" fill="#9A8F86" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="808.5" cy="290" r="13" fill="#9A8F86" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="831.5" cy="290" r="13" fill="#9A8F86" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="774" cy="308" r="13" fill="#9A8F86" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="797" cy="308" r="13" fill="#9A8F86" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="820" cy="308" r="13" fill="#9A8F86" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="762.5" cy="326" r="13" fill="#9A8F86" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="785.5" cy="326" r="13" fill="#9A8F86" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="808.5" cy="326" r="13" fill="#9A8F86" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="831.5" cy="326" r="13" fill="#9A8F86" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="774" cy="344" r="13" fill="#9A8F86" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="797" cy="344" r="13" fill="#9A8F86" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="820" cy="344" r="13" fill="#9A8F86" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="785.5" cy="362" r="13" fill="#9A8F86" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="808.5" cy="362" r="13" fill="#9A8F86" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="797" cy="380" r="13" fill="#9A8F86" stroke="#FFFFFF" stroke-width="2"/>
+<path d="M743 392L851 274" stroke="#2A2023" stroke-width="6" stroke-linecap="round" fill="none"/>
+<text x="687" y="504" class="s" font-size="18" fill="#2A2023" text-anchor="middle" data-w="120">Tinto Fino =</text>
+<text x="687" y="528" class="s" font-size="18" fill="#2A2023" text-anchor="middle" data-w="120">Tempranillo</text>
+<text x="801" y="504" class="s" font-size="18" fill="#2A2023" text-anchor="middle" data-w="100">Malbec:</text>
+<text x="801" y="528" class="s" font-size="18" fill="#2A2023" text-anchor="middle" data-w="100">out</text>
+<rect x="919" y="384" width="94" height="48" rx="3" fill="#E6DFD5" stroke="#9A8F86" stroke-width="3"/>
+<rect x="1021" y="404" width="94" height="28" rx="3" fill="#E6DFD5" stroke="#9A8F86" stroke-width="3"/>
+<path d="M944.1 382V301.7C944.1 282.72 957.678 285.64 957.678 268.12V236H974.322V268.12C974.322 285.64 987.9 282.72 987.9 301.7V382z" fill="#5A1830" stroke="#2A2023" stroke-width="3" stroke-linejoin="round"/>
+<rect x="956.802" y="233" width="18.396" height="17.52" rx="2" fill="#8E2445" stroke="none" stroke-width="0"/>
+<rect x="947.1" y="320.68" width="37.8" height="37.96" rx="2" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<path d="M955.05 335.28L976.95 335.28" stroke="#8E2445" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M955.05 345.5L970.38 345.5" stroke="#8E2445" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M1046.1 402V321.7C1046.1 302.72 1059.678 305.64 1059.678 288.12V256H1076.322V288.12C1076.322 305.64 1089.9 302.72 1089.9 321.7V402z" fill="#8A8F3C" stroke="#2A2023" stroke-width="3" stroke-linejoin="round"/>
+<rect x="1058.8" y="253" width="18.396" height="17.52" rx="2" fill="#8E2445" stroke="none" stroke-width="0"/>
+<rect x="1049.1" y="340.68" width="37.8" height="37.96" rx="2" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<path d="M1057.05 355.28L1078.95 355.28" stroke="#8E2445" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M1057.05 365.5L1072.38 365.5" stroke="#8E2445" stroke-width="3" stroke-linecap="round" fill="none"/>
+<text x="966" y="415" class="h b" font-size="21" fill="#2A2023" text-anchor="middle" data-w="30">1</text>
+<text x="1068" y="425" class="h b" font-size="19" fill="#2A2023" text-anchor="middle" data-w="30">2</text>
+<text x="1017" y="504" class="s" font-size="18" fill="#2A2023" text-anchor="middle" data-w="240">Blue Door, Paper Boat</text>
+<rect x="350" y="752" width="712" height="46" rx="5" fill="#DDBB8B" stroke="#8A6238" stroke-width="3"/>
+<path d="M364 765.8L1002 765.8" stroke="#CDA673" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M364 785.12L912 785.12" stroke="#CDA673" stroke-width="2" stroke-linecap="round" fill="none"/>
+<rect x="366" y="756" width="420" height="38" rx="19" fill="#FFFFFF" stroke="#8A6238" stroke-width="2"/>
+<circle cx="385" cy="775" r="19" fill="#2A2023" stroke="none" stroke-width="0"/>
+<text x="385" y="782" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">1</text>
+<text x="413" y="782" class="h b" font-size="19" fill="#2A2023" data-w="362">Setup lays out the user&#x27;s own book</text>
+<rect x="368" y="610" width="446" height="144" rx="8" fill="#8E2445" stroke="none" stroke-width="0"/>
+<path d="M376 602Q483.5 590 591.0 610V748Q483.5 728 376 740z" fill="#FFFFFF" stroke="#8E2445" stroke-width="3" stroke-linejoin="round"/>
+<path d="M806 602Q698.5 590 591.0 610V748Q698.5 728 806 740z" fill="#FFFFFF" stroke="#8E2445" stroke-width="3" stroke-linejoin="round"/>
+<text x="394" y="640" class="h" font-size="18" fill="#2A2023" data-w="110">Riesling</text>
+<text x="578" y="640" class="h b" font-size="18" fill="#8E2445" text-anchor="end" data-w="80">loved</text>
+<text x="394" y="675" class="h" font-size="18" fill="#2A2023" data-w="110">Tempranillo</text>
+<text x="578" y="675" class="h b" font-size="18" fill="#8E2445" text-anchor="end" data-w="80">to try</text>
+<text x="394" y="710" class="h" font-size="18" fill="#2A2023" data-w="110">Malbec</text>
+<text x="578" y="710" class="h b" font-size="18" fill="#8E2445" text-anchor="end" data-w="80">disliked</text>
+<rect x="600" y="620" width="196" height="30" rx="4" fill="#FAE8ED" stroke="none" stroke-width="0"/>
+<text x="608" y="641" class="h" font-size="18" fill="#2A2023" data-w="126">Blue Door</text>
+<text x="788" y="641" class="h b" font-size="18" fill="#8E2445" text-anchor="end" data-w="44">4.2</text>
+<text x="608" y="676" class="h" font-size="18" fill="#2A2023" data-w="126">Harbour Red</text>
+<text x="788" y="676" class="h b" font-size="18" fill="#8E2445" text-anchor="end" data-w="44">4.0</text>
+<text x="608" y="711" class="h" font-size="18" fill="#2A2023" data-w="126">Rainy Tuesday</text>
+<text x="788" y="711" class="h b" font-size="18" fill="#8E2445" text-anchor="end" data-w="44">3.7</text>
+<g transform="translate(932 750) scale(.8)">
+<path d="M-14 -52L-14 -6" stroke="#62585A" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M14 -52L14 -6" stroke="#62585A" stroke-width="12" stroke-linecap="round" fill="none"/>
+<rect x="-32" y="-130" width="64" height="82" rx="12" fill="#1B5F6D" stroke="none" stroke-width="0"/>
+<rect x="-17" y="-112" width="34" height="22" rx="5" fill="#E1F0F2" stroke="none" stroke-width="0"/>
+<path d="M30 -116L64 -146" stroke="#1B5F6D" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M-30 -116L-47 -72" stroke="#1B5F6D" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M0 -196L0 -210" stroke="#1B5F6D" stroke-width="5" stroke-linecap="round" fill="none"/>
+<circle cx="0" cy="-214" r="7" fill="#1B5F6D" stroke="none" stroke-width="0"/>
+<rect x="-36" y="-196" width="72" height="56" rx="14" fill="#E1F0F2" stroke="#1B5F6D" stroke-width="4"/>
+<circle cx="-14" cy="-170" r="7" fill="#1B5F6D" stroke="none" stroke-width="0"/>
+<circle cx="14" cy="-170" r="7" fill="#1B5F6D" stroke="none" stroke-width="0"/>
+</g>
+<rect x="826" y="756" width="220" height="38" rx="19" fill="#1B5F6D" stroke="none" stroke-width="0"/>
+<text x="936" y="781" class="m" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="196">3 to 7: the model</text>
+<rect x="72" y="570" width="222" height="38" rx="19" fill="#FFFFFF" stroke="#8A6238" stroke-width="2"/>
+<circle cx="91" cy="589" r="19" fill="#2A2023" stroke="none" stroke-width="0"/>
+<text x="91" y="596" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">10</text>
+<text x="119" y="596" class="h b" font-size="19" fill="#2A2023" data-w="164">Home cellar</text>
+<text x="183" y="632" class="s" font-size="18" fill="#2A2023" text-anchor="middle" data-w="218">one fewer, if from home</text>
+<rect x="75" y="646" width="216" height="112" rx="5" fill="#DDBB8B" stroke="#8A6238" stroke-width="4"/>
+<circle cx="105" cy="675" r="20" fill="#8A8F3C" stroke="#2A2023" stroke-width="3"/>
+<circle cx="105" cy="675" r="7" fill="#E6DFD5" stroke="none" stroke-width="0"/>
+<circle cx="157" cy="675" r="20" fill="#5A1830" stroke="#2A2023" stroke-width="3"/>
+<circle cx="157" cy="675" r="7" fill="#E6DFD5" stroke="none" stroke-width="0"/>
+<circle cx="209" cy="675" r="20" fill="#5A1830" stroke="#2A2023" stroke-width="3"/>
+<circle cx="209" cy="675" r="7" fill="#E6DFD5" stroke="none" stroke-width="0"/>
+<circle cx="261" cy="675" r="20" fill="#8A8F3C" stroke="#2A2023" stroke-width="3"/>
+<circle cx="261" cy="675" r="7" fill="#E6DFD5" stroke="none" stroke-width="0"/>
+<circle cx="105" cy="729" r="20" fill="#5A1830" stroke="#2A2023" stroke-width="3"/>
+<circle cx="105" cy="729" r="7" fill="#E6DFD5" stroke="none" stroke-width="0"/>
+<circle cx="157" cy="729" r="20" fill="#F8F5F0" stroke="#2A2023" stroke-width="3" stroke-dasharray="6 5"/>
+<circle cx="209" cy="729" r="20" fill="#8A8F3C" stroke="#2A2023" stroke-width="3"/>
+<circle cx="209" cy="729" r="7" fill="#E6DFD5" stroke="none" stroke-width="0"/>
+<circle cx="261" cy="729" r="20" fill="#5A1830" stroke="#2A2023" stroke-width="3"/>
+<circle cx="261" cy="729" r="7" fill="#E6DFD5" stroke="none" stroke-width="0"/>
+<rect x="56" y="990" width="1088" height="46" rx="5" fill="#DDBB8B" stroke="#8A6238" stroke-width="3"/>
+<path d="M70 1003.8L1084 1003.8" stroke="#CDA673" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M70 1023.12L994 1023.12" stroke="#CDA673" stroke-width="2" stroke-linecap="round" fill="none"/>
+<rect x="72" y="994" width="222" height="38" rx="19" fill="#FFFFFF" stroke="#8A6238" stroke-width="2"/>
+<circle cx="91" cy="1013" r="19" fill="#2A2023" stroke="none" stroke-width="0"/>
+<text x="91" y="1020" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">9</text>
+<text x="119" y="1020" class="h b" font-size="19" fill="#2A2023" data-w="164">Wine: 1.0 to 5.0</text>
+<rect x="350" y="994" width="222" height="38" rx="19" fill="#FFFFFF" stroke="#8A6238" stroke-width="2"/>
+<circle cx="369" cy="1013" r="19" fill="#2A2023" stroke="none" stroke-width="0"/>
+<text x="369" y="1020" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">8</text>
+<text x="397" y="1020" class="h b" font-size="19" fill="#2A2023" data-w="164">Advice: 0 to 5</text>
+<rect x="628" y="994" width="222" height="38" rx="19" fill="#FFFFFF" stroke="#8A6238" stroke-width="2"/>
+<circle cx="647" cy="1013" r="19" fill="#2A2023" stroke="none" stroke-width="0"/>
+<text x="647" y="1020" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">7</text>
+<text x="675" y="1020" class="h b" font-size="19" fill="#2A2023" data-w="164">Saved, then told</text>
+<rect x="906" y="994" width="222" height="38" rx="19" fill="#FFFFFF" stroke="#8A6238" stroke-width="2"/>
+<circle cx="925" cy="1013" r="19" fill="#2A2023" stroke="none" stroke-width="0"/>
+<text x="925" y="1020" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">6</text>
+<text x="953" y="1020" class="h b" font-size="19" fill="#2A2023" data-w="164">Facts looked up</text>
+<path d="M344 1013H307" fill="none" stroke="#2A2023" stroke-width="4" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<path d="M622 1013H585" fill="none" stroke="#2A2023" stroke-width="4" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<path d="M900 1013H863" fill="none" stroke="#2A2023" stroke-width="4" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<path d="M943.8 990V897.6C943.8 875.76 959.424 879.12 959.424 858.96V822H978.576V858.96C978.576 879.12 994.2 875.76 994.2 897.6V990z" fill="#5A1830" stroke="#2A2023" stroke-width="3" stroke-linejoin="round"/>
+<rect x="958.416" y="819" width="21.168" height="20.16" rx="2" fill="#8E2445" stroke="none" stroke-width="0"/>
+<rect x="946.8" y="919.44" width="44.4" height="43.68" rx="2" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<path d="M956.4 936.24L981.6 936.24" stroke="#8E2445" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M956.4 948L974.04 948" stroke="#8E2445" stroke-width="3" stroke-linecap="round" fill="none"/>
+<circle cx="979" cy="932" r="37" fill="none" stroke="#1B5F6D" stroke-width="7"/>
+<path d="M1006 959L1031 984" stroke="#1B5F6D" stroke-width="11" stroke-linecap="round" fill="none"/>
+<text x="1037" y="912" class="m" font-size="18" fill="#2A2023" data-w="94">Alcohol:</text>
+<text x="1037" y="938" class="m b" font-size="18" fill="#1B5F6D" data-w="94">unknown</text>
+<text x="1017" y="1062" class="s" font-size="18" fill="#2A2023" text-anchor="middle" data-w="218">not found, not guessed</text>
+<path d="M619 968H859L841 988H637z" fill="#9A8F86" stroke="#2A2023" stroke-width="3" stroke-linejoin="round"/>
+<path d="M639.7 966V887.9C639.7 869.44 652.906 872.28 652.906 855.24V824H669.094V855.24C669.094 872.28 682.3 869.44 682.3 887.9V966z" fill="#5A1830" stroke="#2A2023" stroke-width="3" stroke-linejoin="round"/>
+<rect x="652.054" y="821" width="17.892" height="17.04" rx="2" fill="#8E2445" stroke="none" stroke-width="0"/>
+<rect x="642.7" y="906.36" width="36.6" height="36.92" rx="2" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<path d="M650.35 920.56L671.65 920.56" stroke="#8E2445" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M650.35 930.5L665.26 930.5" stroke="#8E2445" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M695.7 966V887.9C695.7 869.44 708.906 872.28 708.906 855.24V824H725.094V855.24C725.094 872.28 738.3 869.44 738.3 887.9V966z" fill="#8A8F3C" stroke="#2A2023" stroke-width="3" stroke-linejoin="round"/>
+<rect x="708.054" y="821" width="17.892" height="17.04" rx="2" fill="#8E2445" stroke="none" stroke-width="0"/>
+<rect x="698.7" y="906.36" width="36.6" height="36.92" rx="2" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<path d="M706.35 920.56L727.65 920.56" stroke="#8E2445" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M706.35 930.5L721.26 930.5" stroke="#8E2445" stroke-width="3" stroke-linecap="round" fill="none"/>
+<rect x="759" y="874" width="78" height="92" rx="5" fill="#FFFFFF" stroke="#1B5F6D" stroke-width="3"/>
+<circle cx="798" cy="900" r="14" fill="#1B5F6D" stroke="none" stroke-width="0"/>
+<text x="798" y="907" class="h b" font-size="19" fill="#FFFFFF" text-anchor="middle" data-w="20">i</text>
+<path d="M770 927L826 927" stroke="#1B5F6D" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M770 940L814 940" stroke="#1B5F6D" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M770 953L820 953" stroke="#1B5F6D" stroke-width="4" stroke-linecap="round" fill="none"/>
+<text x="739" y="1062" class="s" font-size="18" fill="#2A2023" text-anchor="middle" data-w="220">up to three wines</text>
+<g transform="translate(395 989) scale(.8)">
+<path d="M-13 -62L-16 -5" stroke="#2A2023" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M13 -62L16 -5" stroke="#2A2023" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M-30 -56V-118a30 28 0 0 1 60 0V-56z" fill="#8E2445"/>
+<path d="M24 -118L64 -144" stroke="#8E2445" stroke-width="13" stroke-linecap="round" fill="none"/>
+<path d="M-24 -118L-41 -74" stroke="#8E2445" stroke-width="13" stroke-linecap="round" fill="none"/>
+<circle cx="0" cy="-174" r="27" fill="#FAE8ED" stroke="#8E2445" stroke-width="4"/>
+<path d="M-27 -180a27 27 0 0 1 54 0q-20 -14 -54 0z" fill="#8E2445"/>
+<circle cx="-8" cy="-170" r="3" fill="#2A2023" stroke="none" stroke-width="0"/>
+<circle cx="10" cy="-170" r="3" fill="#2A2023" stroke="none" stroke-width="0"/>
+</g>
+<path d="M441 826H575a12 12 0 0 1 12 12V868a12 12 0 0 1 -12 12H473L423 896L445 880H441a12 12 0 0 1 -12 -12V838a12 12 0 0 1 12 -12z" fill="#FAE8ED" stroke="#8E2445" stroke-width="3" stroke-linejoin="round"/>
+<text x="449" y="862" class="h" font-size="18" fill="#2A2023" data-w="118">4, good match</text>
+<text x="461" y="1062" class="s" font-size="18" fill="#2A2023" text-anchor="middle" data-w="220">rates the choice</text>
+<path d="M92.56 872.52C88.4 920.36 111.28 926.6 130 928.68C148.72 926.6 171.6 920.36 167.44 872.52z" fill="#8E2445"/>
+<path d="M96.72 822.6C82.16 901.64 102.96 926.6 130 928.68C157.04 926.6 177.84 901.64 163.28 822.6z" fill="none" stroke="#2A2023" stroke-width="4" stroke-linejoin="round"/>
+<path d="M130 928.68L130 986" stroke="#2A2023" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M100.88 989L159.12 989" stroke="#2A2023" stroke-width="6" stroke-linecap="round" fill="none"/>
+<text x="231" y="918" class="h b" font-size="44" fill="#8E2445" text-anchor="middle" data-w="90">4.2</text>
+<text x="231" y="952" class="h" font-size="19" fill="#2A2023" text-anchor="middle" data-w="110">Blue Door</text>
+<text x="183" y="1062" class="s" font-size="18" fill="#2A2023" text-anchor="middle" data-w="220">rates the bottle</text>
+<path d="M1104 524V872" fill="none" stroke="#2A2023" stroke-width="4" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<path d="M130 812V768" fill="none" stroke="#2A2023" stroke-width="4" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<path d="M398 592C392 544 290 566 282 488" fill="none" stroke="#2A2023" stroke-width="4" stroke-linejoin="round" marker-end="url(#ok-2A2023)"/>
+<text x="316" y="590" class="h b" font-size="19" fill="#2A2023" data-w="50">start</text>
+<path d="M262 872C326 850 300 728 362 704" fill="none" stroke="#8E2445" stroke-width="7" stroke-linejoin="round" marker-end="url(#ok-8E2445)"/>
+<path d="M606 596C606 546 572 552 572 492" fill="none" stroke="#8E2445" stroke-width="7" stroke-linejoin="round" marker-end="url(#ok-8E2445)"/>
+<text x="622" y="580" class="h b" font-size="20" fill="#8E2445" data-w="110">next time</text>
+<rect x="56" y="1104" width="1088" height="2" rx="0" fill="#D9D1C5" stroke="none" stroke-width="0"/>
+<text x="600" y="1136" class="s" font-size="17" fill="#62585A" text-anchor="middle" data-w="1088">© 2027 Serhat Kucukler (serhatkucukler) · CC BY 4.0 · github.com/serhatkucukler/wine-assistant</text>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 914" width="1200" height="914" role="img" aria-labelledby="t d">
+<title id="t">A new tasting adds a row. Only a mistake is replaced.</title>
+<desc id="d">A flow chart. It starts with the user&#x27;s line: /wine-assistant rate Harbour Red 2020 4.4. The question is: what does the ledger say about this wine? Five paths. Not there yet: add, a new row is written. Tasted again: retaste, 4.4 gets its own row and 4.0 stays. The old rating was wrong: correct, the number is replaced and the row is marked corrected. Only a note, no rating: note, the text is added with its date and the rating stays. The name only looks alike, such as Harbor and Harbour: the script stops and writes nothing; the next step is retaste with the ledger&#x27;s spelling, Harbour. Below: before each change the old file is copied to backups, after it the check runs.</desc>
+<style>
+.s { font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.h { font-family: Georgia, 'Times New Roman', serif; }
+.m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; }
+.b { font-weight: 700; }
+</style>
+<defs><marker id="ok-62585A" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#62585A"/></marker></defs>
+<rect width="1200" height="914" rx="18" fill="#F8F5F0"/>
+<text x="56" y="88" class="h b" font-size="39" fill="#2A2023" data-w="1088">A new tasting adds a row. Only a mistake is replaced.</text>
+<text x="56" y="130" class="s" font-size="23" fill="#62585A" data-w="1088">What the script does with a rating, by situation. Invented wines.</text>
+<rect x="56" y="168" width="560" height="62" rx="12" fill="#FAE8ED" stroke="#8E2445" stroke-width="3"/>
+<text x="78" y="207" class="m" font-size="20" fill="#8E2445" data-w="522">/wine-assistant rate Harbour Red 2020 4.4</text>
+<path d="M616 199H662" fill="none" stroke="#62585A" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-62585A)"/>
+<rect x="672" y="168" width="472" height="62" rx="30" fill="#FFFFFF" stroke="#2A2023" stroke-width="3"/>
+<text x="908" y="207" class="s b" font-size="21" fill="#2A2023" text-anchor="middle" data-w="430">What does the ledger say about it?</text>
+<text x="92" y="280" class="s" font-size="18" fill="#62585A" data-w="260">Situation</text>
+<text x="480" y="280" class="s" font-size="18" fill="#62585A" data-w="160">Command</text>
+<text x="706" y="280" class="s" font-size="18" fill="#62585A" data-w="420">What the ledger shows</text>
+<path d="M908 230V248H70V702" fill="none" stroke="#62585A" stroke-width="3" stroke-linejoin="round"/>
+<path d="M70 334H88" fill="none" stroke="#62585A" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-62585A)"/>
+<rect x="92" y="298" width="330" height="72" rx="10" fill="#FFFFFF" stroke="#9A8F86" stroke-width="2"/>
+<text x="112" y="341" class="s" font-size="20" fill="#2A2023" data-w="296">Not there yet</text>
+<path d="M422 334H474" fill="none" stroke="#62585A" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-62585A)"/>
+<rect x="480" y="298" width="166" height="72" rx="36" fill="#76570C" stroke="#76570C" stroke-width="3"/>
+<text x="563" y="341" class="m b" font-size="21" fill="#FFFFFF" text-anchor="middle" data-w="140">add</text>
+<path d="M646 334H698" fill="none" stroke="#62585A" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-62585A)"/>
+<rect x="706" y="298" width="438" height="72" rx="10" fill="#FAE8ED" stroke="#8E2445" stroke-width="2"/>
+<text x="726" y="341" class="h" font-size="20" fill="#2A2023" data-w="404">A new row</text>
+<path d="M70 426H88" fill="none" stroke="#62585A" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-62585A)"/>
+<rect x="92" y="390" width="330" height="72" rx="10" fill="#FFFFFF" stroke="#9A8F86" stroke-width="2"/>
+<text x="112" y="433" class="s" font-size="20" fill="#2A2023" data-w="296">Tasted again</text>
+<path d="M422 426H474" fill="none" stroke="#62585A" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-62585A)"/>
+<rect x="480" y="390" width="166" height="72" rx="36" fill="#76570C" stroke="#76570C" stroke-width="3"/>
+<text x="563" y="433" class="m b" font-size="21" fill="#FFFFFF" text-anchor="middle" data-w="140">retaste</text>
+<path d="M646 426H698" fill="none" stroke="#62585A" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-62585A)"/>
+<rect x="706" y="390" width="438" height="72" rx="10" fill="#FAE8ED" stroke="#8E2445" stroke-width="2"/>
+<text x="726" y="433" class="h" font-size="20" fill="#2A2023" data-w="404">4.4 gets its own row, 4.0 stays</text>
+<path d="M70 518H88" fill="none" stroke="#62585A" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-62585A)"/>
+<rect x="92" y="482" width="330" height="72" rx="10" fill="#FFFFFF" stroke="#9A8F86" stroke-width="2"/>
+<text x="112" y="525" class="s" font-size="20" fill="#2A2023" data-w="296">The old rating was wrong</text>
+<path d="M422 518H474" fill="none" stroke="#62585A" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-62585A)"/>
+<rect x="480" y="482" width="166" height="72" rx="36" fill="#76570C" stroke="#76570C" stroke-width="3"/>
+<text x="563" y="525" class="m b" font-size="21" fill="#FFFFFF" text-anchor="middle" data-w="140">correct</text>
+<path d="M646 518H698" fill="none" stroke="#62585A" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-62585A)"/>
+<rect x="706" y="482" width="438" height="72" rx="10" fill="#FAE8ED" stroke="#8E2445" stroke-width="2"/>
+<text x="726" y="525" class="h" font-size="20" fill="#2A2023" data-w="404">Number replaced, marked “corrected”</text>
+<path d="M70 610H88" fill="none" stroke="#62585A" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-62585A)"/>
+<rect x="92" y="574" width="330" height="72" rx="10" fill="#FFFFFF" stroke="#9A8F86" stroke-width="2"/>
+<text x="112" y="617" class="s" font-size="20" fill="#2A2023" data-w="296">Only a note, no rating</text>
+<path d="M422 610H474" fill="none" stroke="#62585A" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-62585A)"/>
+<rect x="480" y="574" width="166" height="72" rx="36" fill="#76570C" stroke="#76570C" stroke-width="3"/>
+<text x="563" y="617" class="m b" font-size="21" fill="#FFFFFF" text-anchor="middle" data-w="140">note</text>
+<path d="M646 610H698" fill="none" stroke="#62585A" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-62585A)"/>
+<rect x="706" y="574" width="438" height="72" rx="10" fill="#FAE8ED" stroke="#8E2445" stroke-width="2"/>
+<text x="726" y="617" class="h" font-size="20" fill="#2A2023" data-w="404">Note added with its date, 4.0 stays</text>
+<path d="M70 702H88" fill="none" stroke="#62585A" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-62585A)"/>
+<rect x="92" y="666" width="330" height="72" rx="10" fill="#FFFFFF" stroke="#9A8F86" stroke-width="2"/>
+<text x="112" y="709" class="s" font-size="20" fill="#2A2023" data-w="296">Harbor or Harbour?</text>
+<path d="M422 702H474" fill="none" stroke="#62585A" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-62585A)"/>
+<rect x="480" y="666" width="166" height="72" rx="36" fill="#FFFFFF" stroke="#76570C" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="563" y="709" class="m b" font-size="21" fill="#76570C" text-anchor="middle" data-w="140">stop</text>
+<path d="M646 702H698" fill="none" stroke="#62585A" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-62585A)"/>
+<rect x="706" y="666" width="438" height="72" rx="10" fill="#F8F5F0" stroke="#9A8F86" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="726" y="709" class="h" font-size="20" fill="#2A2023" data-w="404">Nothing written. Next: retaste as Harbour</text>
+<rect x="56" y="772" width="1088" height="64" rx="10" fill="#F9F0D9" stroke="#76570C" stroke-width="2"/>
+<text x="600" y="811" class="m" font-size="21" fill="#76570C" text-anchor="middle" data-w="1040">Before each change: a copy in backups/. After it: check.</text>
+<rect x="56" y="862" width="1088" height="2" rx="0" fill="#D9D1C5" stroke="none" stroke-width="0"/>
+<text x="600" y="894" class="s" font-size="17" fill="#62585A" text-anchor="middle" data-w="1088">© 2027 Serhat Kucukler (serhatkucukler) · CC BY 4.0 · github.com/serhatkucukler/wine-assistant</text>
+</svg>

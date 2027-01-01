@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 672" width="1280" height="672" role="img" aria-labelledby="t d">
+<title id="t">The menu has stars. The user has notes.</title>
+<desc id="d">Three boxes joined by arrows, with a glass of red wine above. The wine menu: Test Barrel, Malbec, 4.6 stars, and Blue Door, Tinto Fino, 3.9 stars. The user&#x27;s own notes: Malbec is disliked, and Test Barrel was rated 2.5; Tempranillo, also called Tinto Fino, is to try. The suggestion: Blue Door, a grape on the to-try list. Test Barrel is left out, and its stars are not used.</desc>
+<style>
+text { fill: #2A2023; }
+.s { font-family: -apple-system, 'Helvetica Neue', Arial, sans-serif; }
+.h { font-family: Georgia, 'Times New Roman', serif; }
+.b { font-weight: 700; }
+.mu { fill: #62585A; } .wi { fill: #8E2445; } .te { fill: #1B5F6D; }
+</style>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1B5F6D"/></marker>
+</defs>
+<rect width="1280" height="672" rx="18" fill="#F8F5F0"/>
+<text x="64" y="112" data-w="950" class="h b" font-size="58">The menu has stars.</text>
+<text x="64" y="180" data-w="950" class="h b wi" font-size="58">The user has notes.</text>
+
+<g transform="translate(1100 196)">
+<path d="M-36 -62C-40 -16 -18 -10 0 -8C18 -10 40 -16 36 -62z" fill="#8E2445"/>
+<path d="M-32 -110C-46 -34 -26 -10 0 -8C26 -10 46 -34 32 -110z" fill="none" stroke="#2A2023" stroke-width="4" stroke-linejoin="round"/>
+<path d="M0 -8V6M-28 8H28" stroke="#2A2023" stroke-width="5" stroke-linecap="round"/>
+</g>
+
+<rect x="64" y="228" width="352" height="282" rx="12" fill="#FFFFFF" stroke="#D9D1C5" stroke-width="3"/>
+<text x="88" y="272" data-w="304" class="s b mu" font-size="25">Wine menu</text>
+<text x="88" y="324" data-w="304" class="s b" font-size="28">Test Barrel</text>
+<text x="88" y="356" data-w="304" class="s mu" font-size="24">Malbec · 4.6 stars</text>
+<text x="88" y="420" data-w="304" class="s b" font-size="28">Blue Door</text>
+<text x="88" y="452" data-w="304" class="s mu" font-size="24">Tinto Fino · 3.9 stars</text>
+
+<rect x="464" y="228" width="352" height="282" rx="12" fill="#FAE8ED" stroke="#8E2445" stroke-width="3"/>
+<text x="488" y="272" data-w="304" class="s b wi" font-size="25">The user's own notes</text>
+<text x="488" y="324" data-w="304" class="s b" font-size="28">Malbec: disliked</text>
+<text x="488" y="356" data-w="304" class="s mu" font-size="24">Test Barrel rated 2.5</text>
+<text x="488" y="420" data-w="304" class="s b" font-size="28">Tempranillo: to try</text>
+<text x="488" y="452" data-w="304" class="s mu" font-size="24">also called Tinto Fino</text>
+
+<rect x="864" y="228" width="352" height="282" rx="12" fill="#E1F0F2" stroke="#1B5F6D" stroke-width="3"/>
+<text x="888" y="272" data-w="304" class="s b te" font-size="25">Suggestion</text>
+<text x="888" y="330" data-w="304" class="h b" font-size="38">Blue Door</text>
+<text x="888" y="372" data-w="304" class="s" font-size="24">A grape on the to-try list</text>
+<text x="888" y="436" data-w="304" class="s b mu" font-size="25">Left out: Test Barrel</text>
+<text x="888" y="470" data-w="304" class="s mu" font-size="24">its stars are not used</text>
+
+<path d="M424 369H452" fill="none" stroke="#1B5F6D" stroke-width="6" marker-end="url(#k)"/>
+<path d="M824 369H852" fill="none" stroke="#1B5F6D" stroke-width="6" marker-end="url(#k)"/>
+
+<text x="64" y="568" data-w="1152" class="s b" font-size="30">Claude Code skill: wine suggestions, tasting ledger, home cellar</text>
+<text x="64" y="606" data-w="1152" class="s mu" font-size="24">Invented example: wines, stars and ratings are made up.</text>
+<text x="64" y="644" data-w="1152" class="s mu" font-size="18">© 2027 Serhat Kucukler (serhatkucukler) · CC BY 4.0 · github.com/serhatkucukler/wine-assistant</text>
+</svg>
